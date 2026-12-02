@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Opening from '../components/Opening.astro';
+import HudNav from '../components/HudNav.astro';
+import Hero from '../components/Hero.astro';
+import About from '../components/About.astro';
+import Expertise from '../components/Expertise.astro';
+import Projects from '../components/Projects.astro';
+import Certificates from '../components/Certificates.astro';
+import CvDossier from '../components/CvDossier.astro';
+import Contact from '../components/Contact.astro';
+import CertModal from '../components/CertModal.astro';
+---
+<BaseLayout>
+  <Opening />
+  <HudNav />
+  <main id="main-content">
+    <Hero />
+    <About />
+    <Expertise />
+    <Projects />
+    <Certificates />
+    <CvDossier />
+    <Contact />
+  </main>
+  <CertModal />
+
+  <script>
+    import { initPortfolio } from '../scripts/motion';
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initPortfolio, { once: true });
+    } else {
+      initPortfolio();
+    }
+  </script>
+</BaseLayout>

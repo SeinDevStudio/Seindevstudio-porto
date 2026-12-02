@@ -1,0 +1,29 @@
+---
+import { SITE_META } from '../data/portfolio';
+---
+<section id="hero" class="hero replay-sec">
+  <div class="hero-aura"></div>
+  <div class="hero-sweep"></div>
+  <div class="hero-giant-type" id="heroGiant"><span>{SITE_META.concept}</span></div>
+  <div class="hero-subject" id="heroSubject">
+    <img src="/media/saya/main.webp" alt={SITE_META.owner} width="723" height="1280" fetchpriority="high" />
+  </div>
+
+  <div class="hero-top">
+    <span class="mono">{SITE_META.tagline}</span>
+    <span class="mono">{SITE_META.location} · {SITE_META.year}</span>
+  </div>
+
+  <div class="hero-bottom">
+    <h1 class="hero-title">
+      <span class="anim-line-wrap"><span class="anim-line d1" data-i18n="h_l1">BUILDING</span></span>
+      <span class="anim-line-wrap"><span class="anim-line d2" data-i18n="h_l2">DIGITAL</span></span>
+      <span class="anim-line-wrap"><span class="anim-line d3" data-i18n="h_l3">EXPERIENCES.</span></span>
+    </h1>
+    <div class="hero-card-meta anim-up d2">
+      <div class="mono" style="color:var(--hero-muted);">{SITE_META.owner}</div>
+      <div style="font-weight:600; margin:4px 0;">Founder — {SITE_META.brand}</div>
+      <div class="mono" style="color:var(--hero-muted);">Game Dev · Web Dev · Bug Hunting</div>
+    </div>
+  </div>
+</section>

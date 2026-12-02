@@ -1,0 +1,53 @@
+---
+import { SITE_META } from '../data/portfolio';
+---
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"><span class="cursor-dot"></span></div>
+<div class="progress-bar" id="progressBar"></div>
+
+<header class="hud-nav">
+  <a href="#hero" class="hud-signature" id="hudSignature" aria-label="SEINDEVSTUDIO — Return to opening">
+    <svg class="sig-mark" viewBox="0 0 56 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Precision origin crosshair -->
+      <line x1="2" y1="6" x2="10" y2="6" stroke="currentColor" stroke-width="1.2" />
+      <line x1="6" y1="2" x2="6" y2="10" stroke="currentColor" stroke-width="1.2" />
+      <!-- Asymmetric craft-stroke signature path -->
+      <path
+        class="sig-stroke"
+        d="M14 23 C14 13, 25 8, 29 14 C32 19, 20 25, 25 27 C31 29, 39 14, 44 8 C46 15, 42 25, 52 21"
+        stroke="currentColor"
+        stroke-width="1.65"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <!-- Fine architectural baseline -->
+      <line class="sig-axis" x1="14" y1="29" x2="54" y2="29" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.45" />
+      <!-- Orbital craft node -->
+      <circle class="sig-node" cx="52" cy="21" r="2.2" fill="currentColor" />
+    </svg>
+  </a>
+  <div class="hud-controls">
+    <button class="hud-btn magnetic" id="langBtn" type="button" aria-label="Toggle Language">EN / ID</button>
+    <button class="hud-btn magnetic" id="themeBtn" type="button" aria-label="Cycle Theme">BALANCED</button>
+    <button class="hud-btn magnetic" id="menuOpen" type="button" aria-label="Open Navigation Menu">MENU</button>
+  </div>
+</header>
+
+<nav class="menu-overlay" id="menuOverlay" aria-label="Primary Navigation">
+  <div style="display:flex; justify-content:space-between; align-items:center;">
+    <span class="mono" style="opacity:0.65;">{SITE_META.brand} — {SITE_META.concept}</span>
+    <button class="btn-surface" id="menuClose" type="button">Close</button>
+  </div>
+  <ul class="menu-list">
+    <li><a href="#hero"><span><span class="menu-num">01</span><span data-i18n="m1">Opening</span></span><span class="mono">Hero</span></a></li>
+    <li><a href="#about"><span><span class="menu-num">02</span><span data-i18n="m2">Personal Story</span></span><span class="mono">About</span></a></li>
+    <li><a href="#expertise"><span><span class="menu-num">03</span><span data-i18n="m3">Disciplines</span></span><span class="mono">Craft</span></a></li>
+    <li><a href="#projects"><span><span class="menu-num">04</span><span data-i18n="m4">Selected Works</span></span><span class="mono">Projects</span></a></li>
+    <li><a href="#certificates"><span><span class="menu-num">05</span><span data-i18n="m5">Certificates</span></span><span class="mono">Archive</span></a></li>
+    <li><a href="#cv"><span><span class="menu-num">06</span><span data-i18n="m6">Curriculum Vitae</span></span><span class="mono">Dossier</span></a></li>
+    <li><a href="#contact"><span><span class="menu-num">07</span><span data-i18n="m7">Connect</span></span><span class="mono">Contact</span></a></li>
+  </ul>
+  <div class="mono" style="opacity:0.65; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+    <span>{SITE_META.tagline}</span>
+    <span>{SITE_META.location}</span>
+  </div>
+</nav>

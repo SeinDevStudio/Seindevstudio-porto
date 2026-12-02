@@ -1,0 +1,63 @@
+---
+import '../styles/tokens.css';
+import '../styles/global.css';
+import { SITE_META } from '../data/portfolio';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = `${SITE_META.brand} — ${SITE_META.concept}`,
+  description = `${SITE_META.owner} (${SITE_META.brand}) — Independent Game Developer, Web Developer, and Security Researcher. ${SITE_META.tagline}`,
+} = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="en" data-theme="balanced">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta name="author" content={SITE_META.owner} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preload" as="image" href="/media/saya/main.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- FOUC-free theme & language initialization -->
+  <script is:inline>
+    (function () {
+      try {
+        var t = localStorage.getItem('seindev_theme');
+        if (t === 'balanced' || t === 'light' || t === 'dark') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+        var l = localStorage.getItem('seindev_lang');
+        if (l === 'id' || l === 'en') {
+          document.documentElement.setAttribute('lang', l);
+        }
+      } catch (_) {}
+    })();
+  </script>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: SITE_META.owner,
+    alternateName: SITE_META.brand,
+    jobTitle: 'Independent Game & Web Developer',
+    sameAs: [SITE_META.socials.github, SITE_META.socials.instagram, SITE_META.socials.tiktok],
+  })} />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <slot />
+</body>
+</html>

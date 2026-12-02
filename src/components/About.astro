@@ -1,0 +1,28 @@
+---
+import { SITE_META } from '../data/portfolio';
+---
+<section id="about" class="about replay-sec">
+  <div class="about-grid">
+    <div class="about-portrait anim-wipe" id="aboutPortrait">
+      <img class="about-base-img" src="/media/saya/foto.webp" alt={`${SITE_META.owner} Portrait`} width="950" height="1600" loading="lazy" />
+      <img class="about-mask-layer" id="aboutMaskLayer" src="/media/saya/mask.webp" alt="" aria-hidden="true" width="950" height="1600" loading="lazy" />
+    </div>
+
+    <div>
+      <span class="mono anim-up d1" style="color:var(--about-muted); display:inline-block;" data-i18n="about_tag">02 — Personal Story</span>
+      <h2 class="about-headline">
+        <span class="anim-line-wrap"><span class="anim-line d1" data-i18n="about_hl1">Crafting interactive</span></span>
+        <span class="anim-line-wrap"><span class="anim-line d2" data-i18n="about_hl2">worlds &amp; resilient</span></span>
+        <span class="anim-line-wrap"><span class="anim-line d3" data-i18n="about_hl3">web systems.</span></span>
+      </h2>
+      <p class="anim-up d2" style="color:var(--about-muted); font-size:17px;" data-i18n="about_p">
+        Informatics and Computer Engineering Education student at UIN Sjech M. Djamil Djambek Bukittinggi (class of 2022) and independent creator behind SEINDEVSTUDIO. Merging structured system architecture with expressive game and web experiences and security-first thinking.
+      </p>
+      <div class="about-milestones anim-up d3">
+        <div><div class="mono" style="color:var(--about-muted);">2022 – 2027</div><strong>UIN Bukittinggi</strong></div>
+        <div><div class="mono" style="color:var(--about-muted);">Studio</div><strong>{SITE_META.brand}</strong></div>
+        <div><div class="mono" style="color:var(--about-muted);">Focus</div><strong>Game · Web · Security</strong></div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,24 @@
+---
+import { SITE_META } from '../data/portfolio';
+---
+<section id="cv" class="cv-sec replay-sec">
+  <div class="dossier anim-up d1">
+    <div class="dossier-left">
+      <div>
+        <span class="mono" style="color:var(--cv-muted);" data-i18n="cv_tag">06 — Curriculum Vitae</span>
+        <h2 style="font-family:var(--font-display); font-size:52px; line-height:0.9; text-transform:uppercase; margin:14px 0;">RESUME DOSSIER</h2>
+        <p style="color:var(--cv-muted); font-size:14px;" data-i18n="cv_note">Available in English and Indonesian PDF editions.</p>
+      </div>
+      <div style="display:grid; gap:10px;">
+        <a class="btn-surface cv-btn magnetic" href="/docs/CV_Muhammad_Husein_Al_Hafidz_EN.pdf" download data-i18n="cv_dl_en">Download CV (EN · PDF)</a>
+        <a class="btn-surface cv-btn magnetic" href="/docs/CV_Muhammad_Husein_Al_Hafidz_ID.pdf" download data-i18n="cv_dl_id">Download CV (ID · PDF)</a>
+      </div>
+    </div>
+    <div class="dossier-right">
+      <div class="dossier-item"><span class="mono" style="color:var(--cv-muted);">Name</span><div><strong>{SITE_META.owner}</strong> — Independent Game &amp; Web Developer</div></div>
+      <div class="dossier-item"><span class="mono" style="color:var(--cv-muted);">Education</span><div>UIN Sjech M. Djamil Djambek Bukittinggi (2022–2027 expected)<br/><span style="color:var(--cv-muted); font-size:14px;">B.Ed. Informatics &amp; Computer Engineering Education</span></div></div>
+      <div class="dossier-item"><span class="mono" style="color:var(--cv-muted);">Experience</span><div>Freelance Developer — {SITE_META.brand}<br/><span style="color:var(--cv-muted); font-size:14px;">Construct 3 Educational Game (Client) · Laravel &amp; Vite Course Platform (Client)</span></div></div>
+      <div class="dossier-item"><span class="mono" style="color:var(--cv-muted);">Toolkit</span><div style="color:var(--cv-muted); font-size:14px;">Unity (C#), Roblox Studio (Luau), Godot, Construct 3, Laravel, React, Astro, Vite, UML, Web Security.</div></div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,170 @@
+export interface ProjectItem {
+  id: string;
+  num: string;
+  tone: 'tone-dark' | 'tone-ivory' | 'tone-graphite' | 'tone-light';
+  categoryKey: string;
+  statusKey: string;
+  title: string;
+  descEn: string;
+  descId: string;
+  tags: string[];
+  image: string;
+  imageAlt: string;
+}
+
+export interface CertificateItem {
+  id: string;
+  num: string;
+  issuer: string;
+  title: string;
+  pdfPath: string;
+}
+
+export const SITE_META = {
+  brand: 'SEINDEVSTUDIO',
+  concept: 'THE DIGITAL CRAFT',
+  tagline: 'The Person Behind The Digital Craft.',
+  owner: 'Muhammad Husein Al Hafidz',
+  location: 'Bukittinggi, Indonesia',
+  year: '2026',
+  socials: {
+    github: 'https://github.com/SeinDevStudio',
+    instagram: 'https://www.instagram.com/sein69___?bqrl=MXIzdGdwNTZvaDgxMw==',
+    tiktok: 'https://www.tiktok.com/@sein.dev.studio',
+    whatsapp: 'https://wa.me/6282371734112',
+  },
+} as const;
+
+export const PROJECTS: ProjectItem[] = [
+  {
+    id: 'game-edukasi-ips',
+    num: '01',
+    tone: 'tone-dark',
+    categoryKey: 'Thesis Project',
+    statusKey: 'Unity · Educational Game',
+    title: 'Game Edukasi IPS',
+    descEn:
+      'Chronicles of Nusantara — 2D history educational adventure and quiz game applying Fisher-Yates Shuffle randomization, four mini-games, boss quiz, and teacher dashboard.',
+    descId:
+      'Chronicles of Nusantara — game petualangan dan kuis sejarah IPS dengan algoritma Fisher-Yates Shuffle, empat mini-game, boss quiz, dan dashboard guru.',
+    tags: ['Unity', 'C#', 'Supabase', 'Fisher-Yates'],
+    image: '/media/projects/game-ips-1.webp',
+    imageAlt: 'Game Edukasi IPS — Chronicles of Nusantara screenshot',
+  },
+  {
+    id: 'jam-terakhir',
+    num: '02',
+    tone: 'tone-ivory',
+    categoryKey: 'Personal Project',
+    statusKey: 'Roblox Studio · Co-op Horror',
+    title: 'Jam Terakhir',
+    descEn:
+      'Atmospheric Indonesian co-op horror experience built in Roblox Studio featuring multi-chapter progression, randomized roles, and three-place architecture.',
+    descId:
+      'Pengalaman horor co-op bernuansa Indonesia di Roblox Studio dengan progresi multi-bab, peran acak, dan arsitektur tiga place.',
+    tags: ['Roblox Studio', 'Luau', 'GDD'],
+    image: '/media/projects/jam-terakhir-1.webp',
+    imageAlt: 'Jam Terakhir Roblox co-op horror screenshot',
+  },
+  {
+    id: 'kursusku',
+    num: '03',
+    tone: 'tone-graphite',
+    categoryKey: 'Client Work',
+    statusKey: 'Laravel · Vite',
+    title: 'KursusKu',
+    descEn:
+      'Custom course platform website developed for a client using Laravel and Vite with structured course catalog and registration flow.',
+    descId:
+      'Website platform kursus kustom yang dikembangkan untuk klien menggunakan Laravel dan Vite dengan katalog kursus dan alur pendaftaran.',
+    tags: ['Laravel', 'Vite', 'PHP'],
+    image: '/media/projects/kursusku-1.webp',
+    imageAlt: 'KursusKu course platform website screenshot',
+  },
+  {
+    id: 'manajemen-jasa',
+    num: '04',
+    tone: 'tone-light',
+    categoryKey: 'Studio Platform',
+    statusKey: 'Web Application · Order Tracking',
+    title: 'Manajemen Jasa',
+    descEn:
+      'Web service and order-tracking platform for SeinDevStudio featuring service catalog, transparent pricing, and unique order code lookup.',
+    descId:
+      'Platform layanan pembuatan website dan pelacakan pesanan SeinDevStudio dengan katalog layanan, harga transparan, dan kode pelacakan unik.',
+    tags: ['Web App', 'Order Tracking', 'UI/UX'],
+    image: '/media/projects/manajemen-jasa-1.webp',
+    imageAlt: 'Manajemen Jasa SeinDevStudio web platform screenshot',
+  },
+  {
+    id: 'portofolio-archive',
+    num: '05',
+    tone: 'tone-dark',
+    categoryKey: 'Web Design',
+    statusKey: 'Portfolio Iteration',
+    title: 'Portofolio',
+    descEn:
+      'Earlier developer portfolio iteration showcasing full-stack web engineering, game logic systems, and dark editorial interface styling.',
+    descId:
+      'Iterasi portofolio pengembang sebelumnya yang menampilkan rekayasa web full-stack, sistem logika game, dan antarmuka editorial gelap.',
+    tags: ['Frontend', 'UI Design', 'Responsive'],
+    image: '/media/projects/portofolio-1.webp',
+    imageAlt: 'Portofolio SeinDevStudio earlier web iteration screenshot',
+  },
+];
+
+export const CERTIFICATES: CertificateItem[] = [
+  {
+    id: 'cert-mcp',
+    num: '01 · Anthropic',
+    issuer: 'Anthropic',
+    title: 'Model Context Protocol: Advanced Topics',
+    pdfPath: '/docs/certificate-drkxme6wzeyf-1796080157.pdf',
+  },
+  {
+    id: 'cert-claude-101',
+    num: '02 · Anthropic',
+    issuer: 'Anthropic',
+    title: 'Claude 101',
+    pdfPath: '/docs/certificate-p497yizg8usq-1796079576.pdf',
+  },
+];
+
+export const EXPERTISE_LIST = [
+  {
+    key: 'game',
+    num: '01',
+    label: 'GAME DEV',
+    metaEn: '01 — Interactive Worlds',
+    metaId: '01 — Dunia Interaktif',
+    descEn:
+      '2D/3D educational games, co-op horror architecture, Augmented Reality, game design documents (GDD), storyboarding, and level design.',
+    descId:
+      'Game edukasi 2D/3D, arsitektur horor co-op, Augmented Reality, dokumen desain game (GDD), storyboard, dan desain level.',
+    tags: ['Unity (C#)', 'Roblox Studio (Luau)', 'Godot', 'Construct 3'],
+  },
+  {
+    key: 'web',
+    num: '02',
+    label: 'WEB DEV',
+    metaEn: '02 — Custom Web Systems',
+    metaId: '02 — Sistem Web Kustom',
+    descEn:
+      'Custom web platforms, responsive interfaces, and structured backend/frontend engineering tailored to client workflows.',
+    descId:
+      'Platform web kustom, antarmuka responsif, dan rekayasa backend/frontend terstruktur sesuai kebutuhan klien.',
+    tags: ['Laravel', 'React', 'Astro', 'Vite', 'PHP'],
+  },
+  {
+    key: 'sec',
+    num: '03',
+    label: 'BUG HUNTING',
+    metaEn: '03 — Security & Bug Hunting',
+    metaId: '03 — Keamanan & Bug Hunting',
+    descEn:
+      'Bug exploration, web application security testing, and vulnerability analysis to build resilient digital systems.',
+    descId:
+      'Eksplorasi bug, pengujian keamanan aplikasi web, dan analisis kerentanan untuk membangun sistem digital yang lebih tangguh.',
+    tags: ['Web App Security', 'Bug Hunting', 'Vulnerability Analysis'],
+  },
+] as const;

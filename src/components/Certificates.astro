@@ -1,0 +1,40 @@
+---
+import { CERTIFICATES } from '../data/portfolio';
+---
+<section id="certificates" class="cert-sec replay-sec">
+  <div style="max-width:1380px; margin:0 auto; display:flex; justify-content:space-between;">
+    <span class="mono anim-up d1" style="color:var(--cert-muted);" data-i18n="cert_tag">05 — Certificates</span>
+    <span class="mono anim-up d1" style="color:var(--cert-muted);" data-i18n="cert_sub">Verified Archive</span>
+  </div>
+  <div class="exhibition-grid">
+    {CERTIFICATES.map((c, idx) => (
+      <div class={`plinth anim-up d${idx + 1}`}>
+        <span class="mono" style="color:var(--cert-muted);">{c.num}</span>
+        <div class="plinth-frame">
+          <embed src={`${c.pdfPath}#toolbar=0&navpanes=0`} type="application/pdf" />
+        </div>
+        <div>
+          <h3 style="font-family:var(--font-display); font-size:28px; line-height:1; text-transform:uppercase; margin-bottom:14px;">{c.title}</h3>
+          <button
+            class="btn-surface plinth-btn"
+            type="button"
+            data-cert={`${c.title} — ${c.issuer}`}
+            data-src={c.pdfPath}
+            data-i18n="cert_btn"
+          >
+            View Certificate
+          </button>
+        </div>
+      </div>
+    ))}
+
+    <div class="plinth anim-up d3" style="opacity:0.65;">
+      <span class="mono" style="color:var(--cert-muted);">03 · Upcoming</span>
+      <div class="plinth-frame"><span class="mono">Pending Document</span></div>
+      <div>
+        <h3 style="font-family:var(--font-display); font-size:28px; line-height:1; text-transform:uppercase; margin-bottom:14px;">Future Archive Slot</h3>
+        <span class="mono" style="color:var(--cert-muted);">To be added</span>
+      </div>
+    </div>
+  </div>
+</section>

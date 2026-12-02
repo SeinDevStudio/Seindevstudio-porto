@@ -1,0 +1,42 @@
+---
+import { PROJECTS } from '../data/portfolio';
+const totalStr = String(PROJECTS.length).padStart(2, '0');
+---
+<section id="projects" class="projects-outer replay-sec">
+  <div class="projects-sticky" id="projectsSticky">
+    <div class="projects-head">
+      <span class="mono" data-i18n="prj_tag">04 — Selected Works</span>
+      <span class="mono" data-i18n="prj_hint">Scroll to explore projects</span>
+    </div>
+
+    <div class="projects-rail" id="prjRail" data-count={PROJECTS.length}>
+      {PROJECTS.map((p) => (
+        <article class={`prj-scene ${p.tone}`}>
+          <div class="prj-visual">
+            <div class="prj-grid-bg"></div>
+            <span class="mono prj-visual-badge">{p.num} · {p.categoryKey}</span>
+            <div class="prj-media-frame">
+              <img class="prj-photo" src={p.image} alt={p.imageAlt} loading="lazy" />
+            </div>
+          </div>
+          <div class="prj-body">
+            <div>
+              <span class="mono">{p.statusKey}</span>
+              <h3 class="prj-title">{p.title}</h3>
+              <p class="prj-desc" data-en={p.descEn} data-id={p.descId}>{p.descEn}</p>
+            </div>
+            <div class="tags">
+              {p.tags.map((tag) => <span class="tag">{tag}</span>)}
+            </div>
+          </div>
+          <span class="prj-num">{p.num}</span>
+        </article>
+      ))}
+    </div>
+
+    <div class="projects-foot">
+      <span class="mono" id="railCounter">01 of {totalStr}</span>
+      <div class="rail-track"><div class="rail-fill" id="railFill"></div></div>
+    </div>
+  </div>
+</section>
