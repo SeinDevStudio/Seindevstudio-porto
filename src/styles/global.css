@@ -282,14 +282,14 @@ html.has-custom-cursor .cursor-ring.is-visible {
   transition: transform 1.6s var(--ease-expo);
 }
 .hero.is-visible .hero-sweep { transform: rotate(22deg) translateX(260%); }
-.hero-giant-type { position: absolute; inset: 0; display: grid; place-items: center; padding: 0 var(--px); pointer-events: none; z-index: 1; overflow: hidden; }
+.hero-giant-type { position: absolute; inset: 0; display: grid; place-items: center; padding: 0 2vw; pointer-events: none; z-index: 1; overflow: hidden; }
 .hero-giant-type span {
-  font-family: var(--font-display); font-weight: 800; font-size: clamp(54px, 11.8vw, 190px);
+  font-family: var(--font-display); font-weight: 800; font-size: clamp(64px, 18.8vw, 290px);
   line-height: 0.82; letter-spacing: -0.03em; text-transform: uppercase;
-  white-space: nowrap; text-align: center; max-width: 100%; color: var(--hero-ghost);
+  white-space: normal; text-align: center; max-width: 10.5ch; color: var(--hero-ghost);
 }
 @media (max-width: 639px) {
-  .hero-giant-type span { white-space: normal; font-size: clamp(60px, 17vw, 96px); line-height: 0.86; }
+  .hero-giant-type span { font-size: clamp(58px, 18.5vw, 96px); line-height: 0.84; }
 }
 .hero-subject {
   position: absolute; left: 50%; bottom: 0; transform: translateX(-50%);
