@@ -143,6 +143,21 @@ export const PROJECTS: ProjectItem[] = [
     imageAlt: 'Cyber Breach: Firewall Escape 3D stealth game screenshot',
     liveUrl: 'https://cyber-breach-firewall-escape.vercel.app',
   },
+  {
+    id: 'pencatat-keuangan-ai',
+    num: '08',
+    tone: 'tone-light',
+    categoryKey: 'Web App · PWA',
+    statusKey: 'Next.js · Supabase · Gemini AI',
+    title: 'Catatan Keuangan AI',
+    descEn:
+      'Private single-user personal finance ledger and PWA featuring natural-language transaction parsing, receipt scanning, monthly category budget limits, Gemini Q&A insights, and PDF report export.',
+    descId:
+      'Aplikasi web dan PWA pencatat keuangan pribadi dengan input bahasa alami, scan foto struk, batas anggaran kategori bulanan, tanya jawab Gemini AI, serta ekspor laporan PDF.',
+    tags: ['Next.js', 'Supabase', 'Gemini AI', 'PWA'],
+    image: '/media/projects/pencatat-keuangan-1.webp',
+    imageAlt: 'Catatan Keuangan AI personal finance tracker screenshot',
+  },
 ];
 
 export const CERTIFICATES: CertificateItem[] = [
