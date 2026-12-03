@@ -111,6 +111,21 @@ export const PROJECTS: ProjectItem[] = [
     image: '/media/projects/portofolio-1.webp',
     imageAlt: 'Portofolio SeinDevStudio earlier web iteration screenshot',
   },
+  {
+    id: 'bug-hunter-assistant',
+    num: '06',
+    tone: 'tone-ivory',
+    categoryKey: 'Cyber Security',
+    statusKey: 'Next.js · Supabase · Gemini AI',
+    title: 'Purple Team Security Hub',
+    descEn:
+      'Private Red & Blue Team security operations hub featuring OWASP WSTG target checklists, SSRF-hardened passive header & recon scanner, Blue Team hardening config generator, and Gemini AI bug report & SOC incident triage.',
+    descId:
+      'Workspace keamanan Red Team & Blue Team dengan checklist OWASP WSTG, passive security header scanner anti-SSRF, generator konfigurasi hardening server, serta asisten AI Gemini untuk laporan bug bounty dan SOC triage.',
+    tags: ['Next.js', 'Supabase', 'Gemini AI', 'AppSec'],
+    image: '/media/projects/bug-hunter-1.webp',
+    imageAlt: 'Purple Team Security Hub dashboard screenshot',
+  },
 ];
 
 export const CERTIFICATES: CertificateItem[] = [
