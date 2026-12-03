@@ -15,9 +15,21 @@ const totalStr = String(PROJECTS.length).padStart(2, '0');
           <div class="prj-visual">
             <div class="prj-grid-bg"></div>
             <span class="mono prj-visual-badge">{p.num} · {p.categoryKey}</span>
-            <div class="prj-media-frame">
-              <img class="prj-photo" src={p.image} alt={p.imageAlt} loading="lazy" />
-            </div>
+            {p.liveUrl ? (
+              <a
+                class="prj-media-frame prj-media-link"
+                href={p.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Open ${p.title}`}
+              >
+                <img class="prj-photo" src={p.image} alt={p.imageAlt} loading="lazy" />
+              </a>
+            ) : (
+              <div class="prj-media-frame">
+                <img class="prj-photo" src={p.image} alt={p.imageAlt} loading="lazy" />
+              </div>
+            )}
           </div>
           <div class="prj-body">
             <div>
@@ -25,8 +37,22 @@ const totalStr = String(PROJECTS.length).padStart(2, '0');
               <h3 class="prj-title">{p.title}</h3>
               <p class="prj-desc" data-en={p.descEn} data-id={p.descId}>{p.descEn}</p>
             </div>
-            <div class="tags">
-              {p.tags.map((tag) => <span class="tag">{tag}</span>)}
+            <div>
+              <div class="tags">
+                {p.tags.map((tag) => <span class="tag">{tag}</span>)}
+              </div>
+              {p.liveUrl && (
+                <div class="prj-actions">
+                  <a
+                    class="btn-surface prj-live-btn"
+                    href={p.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Play Live ↗
+                  </a>
+                </div>
+              )}
             </div>
           </div>
           <span class="prj-num">{p.num}</span>

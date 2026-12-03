@@ -10,6 +10,7 @@ export interface ProjectItem {
   tags: string[];
   image: string;
   imageAlt: string;
+  liveUrl?: string;
 }
 
 export interface CertificateItem {
@@ -125,6 +126,22 @@ export const PROJECTS: ProjectItem[] = [
     tags: ['Next.js', 'Supabase', 'Gemini AI', 'AppSec'],
     image: '/media/projects/bug-hunter-1.webp',
     imageAlt: 'Purple Team Security Hub dashboard screenshot',
+  },
+  {
+    id: 'cyber-breach-firewall-escape',
+    num: '07',
+    tone: 'tone-graphite',
+    categoryKey: 'Game Dev',
+    statusKey: 'Three.js · TypeScript · WebGL',
+    title: 'Cyber Breach: Firewall Escape',
+    descEn:
+      '3D third-person stealth infiltration game built with Three.js and TypeScript featuring 5 fortified server sectors, line-of-sight patrol drones, firewall lasers, phase dash, and procedural Web Audio synth.',
+    descId:
+      'Game stealth infiltrasi 3D third-person berbasis Three.js dan TypeScript dengan 5 sektor server, drone patroli line-of-sight, laser firewall, phase dash, dan audio synth prosedural.',
+    tags: ['Three.js', 'TypeScript', 'WebGL', 'Web Audio'],
+    image: '/media/projects/cyber-breach-1.webp',
+    imageAlt: 'Cyber Breach: Firewall Escape 3D stealth game screenshot',
+    liveUrl: 'https://cyber-breach-firewall-escape.vercel.app',
   },
 ];
 

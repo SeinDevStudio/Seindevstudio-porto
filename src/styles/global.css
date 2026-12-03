@@ -399,6 +399,10 @@ html.has-custom-cursor .cursor-ring.is-visible {
   transition: transform 0.7s var(--ease-expo), filter 0.5s;
 }
 .prj-scene:hover .prj-photo { transform: scale(1.02); filter: grayscale(10%) contrast(1.04); }
+.prj-media-link { cursor: pointer; }
+.prj-actions { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; }
+.prj-live-btn { text-decoration: none; color: inherit; border-color: currentColor; }
+.prj-live-btn:hover { background: color-mix(in srgb, currentColor 14%, transparent); }
 .prj-visual-badge { position: absolute; top: 24px; left: 24px; z-index: 4; display: inline-block; padding: 5px 10px; border-radius: var(--radius-sm); background: rgba(16, 16, 16, 0.82); color: #F5F4F0; backdrop-filter: blur(6px); }
 .prj-body { padding: 36px; display: flex; flex-direction: column; justify-content: space-between; position: relative; z-index: 2; }
 .prj-title { font-family: var(--font-display); font-weight: 800; font-size: clamp(34px, 4.4vw, 60px); line-height: 0.9; text-transform: uppercase; margin: 10px 0 14px; }
