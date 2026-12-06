@@ -229,6 +229,13 @@ export const CERTIFICATES: CertificateItem[] = [
     title: 'Claude 101',
     pdfPath: '/docs/certificate-p497yizg8usq-1796079576.pdf',
   },
+  {
+    id: 'cert-cisco-cybersecurity',
+    num: '03 · Cisco',
+    issuer: 'Cisco Networking Academy',
+    title: 'Introduction to Cybersecurity',
+    pdfPath: '/docs/certificate-introduction-to-cybersecurity.pdf',
+  },
 ];
 
 export const EXPERTISE_LIST = [
