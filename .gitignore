@@ -38,3 +38,6 @@ desktop.ini
 # Local preview / cache
 .cache/
 .temp/
+
+# Raw source assets (optimized assets live in public/)
+asset/

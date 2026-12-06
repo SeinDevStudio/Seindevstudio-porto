@@ -48,8 +48,9 @@ const totalStr = String(PROJECTS.length).padStart(2, '0');
                     href={p.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
+                    data-i18n={p.liveLabelKey ?? 'prj_live_play'}
                   >
-                    Play Live ↗
+                    {p.liveLabelKey === 'prj_live_product' ? 'View Product ↗' : 'Play Live ↗'}
                   </a>
                 </div>
               )}

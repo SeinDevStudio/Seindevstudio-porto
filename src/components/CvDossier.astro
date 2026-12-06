@@ -6,7 +6,7 @@ import { SITE_META } from '../data/portfolio';
     <div class="dossier-left">
       <div>
         <span class="mono" style="color:var(--cv-muted);" data-i18n="cv_tag">06 — Curriculum Vitae</span>
-        <h2 style="font-family:var(--font-display); font-size:52px; line-height:0.9; text-transform:uppercase; margin:14px 0;">RESUME DOSSIER</h2>
+        <h2 style="font-family:var(--font-display); font-size:52px; line-height:0.9; text-transform:uppercase; margin:14px 0;" data-i18n="cv_title">RESUME DOSSIER</h2>
         <p style="color:var(--cv-muted); font-size:14px;" data-i18n="cv_note">Available in English and Indonesian PDF editions.</p>
       </div>
       <div style="display:grid; gap:10px;">
@@ -15,10 +15,10 @@ import { SITE_META } from '../data/portfolio';
       </div>
     </div>
     <div class="dossier-right">
-      <div class="dossier-item"><span class="mono" style="color:var(--cv-muted);">Name</span><div><strong>{SITE_META.owner}</strong> — Independent Game &amp; Web Developer</div></div>
-      <div class="dossier-item"><span class="mono" style="color:var(--cv-muted);">Education</span><div>UIN Sjech M. Djamil Djambek Bukittinggi (2022–2027 expected)<br/><span style="color:var(--cv-muted); font-size:14px;">B.Ed. Informatics &amp; Computer Engineering Education</span></div></div>
-      <div class="dossier-item"><span class="mono" style="color:var(--cv-muted);">Experience</span><div>Freelance Developer — {SITE_META.brand}<br/><span style="color:var(--cv-muted); font-size:14px;">Construct 3 Educational Game (Client) · Laravel &amp; Vite Course Platform (Client)</span></div></div>
-      <div class="dossier-item"><span class="mono" style="color:var(--cv-muted);">Toolkit</span><div style="color:var(--cv-muted); font-size:14px;">Unity (C#), Roblox Studio (Luau), Godot, Construct 3, Laravel, React, Astro, Vite, UML, Web Security.</div></div>
+      <div class="dossier-item"><span class="mono" style="color:var(--cv-muted);" data-i18n="cv_lbl_name">Name</span><div><strong>{SITE_META.owner}</strong> — <span data-i18n="cv_role">Independent Game &amp; Web Developer</span></div></div>
+      <div class="dossier-item"><span class="mono" style="color:var(--cv-muted);" data-i18n="cv_lbl_edu">Education</span><div>UIN Sjech M. Djamil Djambek Bukittinggi (2022–2027)<br/><span style="color:var(--cv-muted); font-size:14px;" data-i18n="cv_edu_detail">B.Ed. Informatics &amp; Computer Engineering Education</span></div></div>
+      <div class="dossier-item"><span class="mono" style="color:var(--cv-muted);" data-i18n="cv_lbl_exp">Experience</span><div><span data-i18n="cv_exp_title">Freelance Developer — {SITE_META.brand}</span><br/><span style="color:var(--cv-muted); font-size:14px;" data-i18n="cv_exp_detail">Construct 3 Educational Game (Client) · Laravel &amp; Vite Course Platform (Client)</span></div></div>
+      <div class="dossier-item"><span class="mono" style="color:var(--cv-muted);" data-i18n="cv_lbl_tools">Toolkit</span><div style="color:var(--cv-muted); font-size:14px;">Unity (C#), Roblox Studio (Luau), Godot, Construct 3, Laravel, React, Astro, Vite, UML, Web Security.</div></div>
     </div>
   </div>
 </section>

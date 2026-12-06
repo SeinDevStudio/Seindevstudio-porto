@@ -11,6 +11,7 @@ export interface ProjectItem {
   image: string;
   imageAlt: string;
   liveUrl?: string;
+  liveLabelKey?: 'prj_live_play' | 'prj_live_product';
 }
 
 export interface CertificateItem {
@@ -33,6 +34,7 @@ export const SITE_META = {
     instagram: 'https://www.instagram.com/sein69___?bqrl=MXIzdGdwNTZvaDgxMw==',
     tiktok: 'https://www.tiktok.com/@sein.dev.studio',
     whatsapp: 'https://wa.me/6282371734112',
+    lynk: 'https://lynk.id/seindevstudio',
   },
 } as const;
 
@@ -142,6 +144,7 @@ export const PROJECTS: ProjectItem[] = [
     image: '/media/projects/cyber-breach-1.webp',
     imageAlt: 'Cyber Breach: Firewall Escape 3D stealth game screenshot',
     liveUrl: 'https://cyber-breach-firewall-escape.vercel.app',
+    liveLabelKey: 'prj_live_play',
   },
   {
     id: 'pencatat-keuangan-ai',
@@ -157,6 +160,57 @@ export const PROJECTS: ProjectItem[] = [
     tags: ['Next.js', 'Supabase', 'Gemini AI', 'PWA'],
     image: '/media/projects/pencatat-keuangan-1.webp',
     imageAlt: 'Catatan Keuangan AI personal finance tracker screenshot',
+  },
+  {
+    id: 'template-bauhaus',
+    num: '09',
+    tone: 'tone-dark',
+    categoryKey: 'Digital Product',
+    statusKey: 'HTML · CSS · GSAP',
+    title: 'Template Portofolio: Bauhaus',
+    descEn:
+      'Modular Bauhaus-inspired portfolio template featuring bold asymmetric grids, primary color accents, bilingual ID/EN support, light/dark modes, and bidirectional GSAP ScrollTrigger motion.',
+    descId:
+      'Template website portofolio bergaya Bauhaus dengan grid asimetris tegas, aksen warna primer, dukungan bilingual ID/EN, mode terang/gelap, dan animasi GSAP ScrollTrigger dua arah.',
+    tags: ['HTML', 'CSS', 'GSAP', 'Lynk.id'],
+    image: '/media/projects/template-bauhaus-1.webp',
+    imageAlt: 'Template Portofolio Bauhaus Edition screenshot',
+    liveUrl: 'https://lynk.id/seindevstudio/0pg9rpjpegyl',
+    liveLabelKey: 'prj_live_product',
+  },
+  {
+    id: 'template-liquid-glass',
+    num: '10',
+    tone: 'tone-ivory',
+    categoryKey: 'Digital Product',
+    statusKey: 'HTML · CSS · GSAP',
+    title: 'Template Portofolio: Liquid Glass',
+    descEn:
+      'Modern glassmorphism portfolio template featuring frosted translucent panels, dynamic gradient backdrop, bilingual ID/EN support, light/dark themes, and single-file data.js customization.',
+    descId:
+      'Template website portofolio bergaya Liquid Glass dengan panel kaca buram transparan, latar gradien dinamis, dukungan bilingual ID/EN, mode terang/gelap, dan kustomisasi mudah lewat data.js.',
+    tags: ['HTML', 'CSS', 'GSAP', 'Lynk.id'],
+    image: '/media/projects/template-liquid-glass-1.webp',
+    imageAlt: 'Template Portofolio Liquid Glass screenshot',
+    liveUrl: 'https://lynk.id/seindevstudio/46nz0jnw75j2',
+    liveLabelKey: 'prj_live_product',
+  },
+  {
+    id: 'template-manga',
+    num: '11',
+    tone: 'tone-graphite',
+    categoryKey: 'Digital Product',
+    statusKey: 'HTML · CSS · GSAP',
+    title: 'Template Portofolio: Manga',
+    descEn:
+      'Japanese comic-inspired portfolio template with crisp ink panel borders, halftone screentone textures, speed lines, Manga Paper/Dark Ink themes, and GSAP ScrollTrigger animations.',
+    descId:
+      'Template website portofolio bergaya Manga Jepang dengan bingkai panel tinta tegas, tekstur halftone screentone, speed lines, tema Manga Paper/Dark Ink, serta animasi GSAP ScrollTrigger.',
+    tags: ['HTML', 'CSS', 'GSAP', 'Lynk.id'],
+    image: '/media/projects/template-manga-1.webp',
+    imageAlt: 'Template Portofolio Manga Edition screenshot',
+    liveUrl: 'https://lynk.id/seindevstudio/5dkzg3ed7o00',
+    liveLabelKey: 'prj_live_product',
   },
 ];
 

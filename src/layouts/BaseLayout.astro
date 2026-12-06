@@ -6,12 +6,16 @@ import { SITE_META } from '../data/portfolio';
 interface Props {
   title?: string;
   description?: string;
+  ogImage?: string;
 }
 
 const {
   title = `${SITE_META.brand} — ${SITE_META.concept}`,
   description = `${SITE_META.owner} (${SITE_META.brand}) — Independent Game Developer, Web Developer, and Security Researcher. ${SITE_META.tagline}`,
+  ogImage = '/media/saya/main.webp',
 } = Astro.props;
+
+const resolvedOgImage = new URL(ogImage, Astro.site ?? 'https://portfolio.seindevstudio.web.id').toString();
 ---
 <!DOCTYPE html>
 <html lang="en" data-theme="balanced">
@@ -24,7 +28,9 @@ const {
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content={resolvedOgImage} />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content={resolvedOgImage} />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preload" as="image" href="/media/saya/main.webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -53,7 +59,7 @@ const {
     name: SITE_META.owner,
     alternateName: SITE_META.brand,
     jobTitle: 'Independent Game & Web Developer',
-    sameAs: [SITE_META.socials.github, SITE_META.socials.instagram, SITE_META.socials.tiktok],
+    sameAs: [SITE_META.socials.github, SITE_META.socials.instagram, SITE_META.socials.tiktok, SITE_META.socials.lynk],
   })} />
 </head>
 <body>
