@@ -15,7 +15,9 @@ const {
   ogImage = '/media/saya/main.webp',
 } = Astro.props;
 
-const resolvedOgImage = new URL(ogImage, Astro.site ?? 'https://portfolio.seindevstudio.web.id').toString();
+const siteOrigin = Astro.site ?? new URL('https://portfolio.seindevstudio.web.id');
+const resolvedOgImage = new URL(ogImage, siteOrigin).toString();
+const canonicalUrl = new URL(Astro.url.pathname, siteOrigin).toString();
 ---
 <!DOCTYPE html>
 <html lang="en" data-theme="balanced">
@@ -25,6 +27,8 @@ const resolvedOgImage = new URL(ogImage, Astro.site ?? 'https://portfolio.seinde
   <title>{title}</title>
   <meta name="description" content={description} />
   <meta name="author" content={SITE_META.owner} />
+  <link rel="canonical" href={canonicalUrl} />
+  <meta property="og:url" content={canonicalUrl} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:type" content="website" />

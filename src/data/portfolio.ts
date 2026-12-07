@@ -12,6 +12,8 @@ export interface ProjectItem {
   imageAlt: string;
   liveUrl?: string;
   liveLabelKey?: 'prj_live_play' | 'prj_live_product';
+  featured?: boolean;
+  filterGroup: 'game' | 'web' | 'sec' | 'product';
 }
 
 export interface CertificateItem {
@@ -20,6 +22,7 @@ export interface CertificateItem {
   issuer: string;
   title: string;
   pdfPath: string;
+  thumbImage: string;
 }
 
 export const SITE_META = {
@@ -40,99 +43,9 @@ export const SITE_META = {
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: 'game-edukasi-ips',
+    id: 'cyber-breach-firewall-escape',
     num: '01',
     tone: 'tone-dark',
-    categoryKey: 'Thesis Project',
-    statusKey: 'Unity · Educational Game',
-    title: 'Game Edukasi IPS',
-    descEn:
-      'Chronicles of Nusantara — 2D history educational adventure and quiz game applying Fisher-Yates Shuffle randomization, four mini-games, boss quiz, and teacher dashboard.',
-    descId:
-      'Chronicles of Nusantara — game petualangan dan kuis sejarah IPS dengan algoritma Fisher-Yates Shuffle, empat mini-game, boss quiz, dan dashboard guru.',
-    tags: ['Unity', 'C#', 'Supabase', 'Fisher-Yates'],
-    image: '/media/projects/game-ips-1.webp',
-    imageAlt: 'Game Edukasi IPS — Chronicles of Nusantara screenshot',
-  },
-  {
-    id: 'jam-terakhir',
-    num: '02',
-    tone: 'tone-ivory',
-    categoryKey: 'Personal Project',
-    statusKey: 'Roblox Studio · Co-op Horror',
-    title: 'Jam Terakhir',
-    descEn:
-      'Atmospheric Indonesian co-op horror experience built in Roblox Studio featuring multi-chapter progression, randomized roles, and three-place architecture.',
-    descId:
-      'Pengalaman horor co-op bernuansa Indonesia di Roblox Studio dengan progresi multi-bab, peran acak, dan arsitektur tiga place.',
-    tags: ['Roblox Studio', 'Luau', 'GDD'],
-    image: '/media/projects/jam-terakhir-1.webp',
-    imageAlt: 'Jam Terakhir Roblox co-op horror screenshot',
-  },
-  {
-    id: 'kursusku',
-    num: '03',
-    tone: 'tone-graphite',
-    categoryKey: 'Client Work',
-    statusKey: 'Laravel · Vite',
-    title: 'KursusKu',
-    descEn:
-      'Custom course platform website developed for a client using Laravel and Vite with structured course catalog and registration flow.',
-    descId:
-      'Website platform kursus kustom yang dikembangkan untuk klien menggunakan Laravel dan Vite dengan katalog kursus dan alur pendaftaran.',
-    tags: ['Laravel', 'Vite', 'PHP'],
-    image: '/media/projects/kursusku-1.webp',
-    imageAlt: 'KursusKu course platform website screenshot',
-  },
-  {
-    id: 'manajemen-jasa',
-    num: '04',
-    tone: 'tone-light',
-    categoryKey: 'Studio Platform',
-    statusKey: 'Web Application · Order Tracking',
-    title: 'Manajemen Jasa',
-    descEn:
-      'Web service and order-tracking platform for SeinDevStudio featuring service catalog, transparent pricing, and unique order code lookup.',
-    descId:
-      'Platform layanan pembuatan website dan pelacakan pesanan SeinDevStudio dengan katalog layanan, harga transparan, dan kode pelacakan unik.',
-    tags: ['Web App', 'Order Tracking', 'UI/UX'],
-    image: '/media/projects/manajemen-jasa-1.webp',
-    imageAlt: 'Manajemen Jasa SeinDevStudio web platform screenshot',
-  },
-  {
-    id: 'portofolio-archive',
-    num: '05',
-    tone: 'tone-dark',
-    categoryKey: 'Web Design',
-    statusKey: 'Portfolio Iteration',
-    title: 'Portofolio',
-    descEn:
-      'Earlier developer portfolio iteration showcasing full-stack web engineering, game logic systems, and dark editorial interface styling.',
-    descId:
-      'Iterasi portofolio pengembang sebelumnya yang menampilkan rekayasa web full-stack, sistem logika game, dan antarmuka editorial gelap.',
-    tags: ['Frontend', 'UI Design', 'Responsive'],
-    image: '/media/projects/portofolio-1.webp',
-    imageAlt: 'Portofolio SeinDevStudio earlier web iteration screenshot',
-  },
-  {
-    id: 'bug-hunter-assistant',
-    num: '06',
-    tone: 'tone-ivory',
-    categoryKey: 'Cyber Security',
-    statusKey: 'Next.js · Supabase · Gemini AI',
-    title: 'Purple Team Security Hub',
-    descEn:
-      'Private Red & Blue Team security operations hub featuring OWASP WSTG target checklists, SSRF-hardened passive header & recon scanner, Blue Team hardening config generator, and Gemini AI bug report & SOC incident triage.',
-    descId:
-      'Workspace keamanan Red Team & Blue Team dengan checklist OWASP WSTG, passive security header scanner anti-SSRF, generator konfigurasi hardening server, serta asisten AI Gemini untuk laporan bug bounty dan SOC triage.',
-    tags: ['Next.js', 'Supabase', 'Gemini AI', 'AppSec'],
-    image: '/media/projects/bug-hunter-1.webp',
-    imageAlt: 'Purple Team Security Hub dashboard screenshot',
-  },
-  {
-    id: 'cyber-breach-firewall-escape',
-    num: '07',
-    tone: 'tone-graphite',
     categoryKey: 'Game Dev',
     statusKey: 'Three.js · TypeScript · WebGL',
     title: 'Cyber Breach: Firewall Escape',
@@ -145,11 +58,30 @@ export const PROJECTS: ProjectItem[] = [
     imageAlt: 'Cyber Breach: Firewall Escape 3D stealth game screenshot',
     liveUrl: 'https://cyber-breach-firewall-escape.vercel.app',
     liveLabelKey: 'prj_live_play',
+    featured: true,
+    filterGroup: 'game',
+  },
+  {
+    id: 'bug-hunter-assistant',
+    num: '02',
+    tone: 'tone-ivory',
+    categoryKey: 'Cyber Security',
+    statusKey: 'Next.js · Supabase · Gemini AI',
+    title: 'Purple Team Security Hub',
+    descEn:
+      'Private Red & Blue Team security operations hub featuring OWASP WSTG target checklists, SSRF-hardened passive header & recon scanner, Blue Team hardening config generator, and Gemini AI bug report & SOC incident triage.',
+    descId:
+      'Workspace keamanan Red Team & Blue Team dengan checklist OWASP WSTG, passive security header scanner anti-SSRF, generator konfigurasi hardening server, serta asisten AI Gemini untuk laporan bug bounty dan SOC triage.',
+    tags: ['Next.js', 'Supabase', 'Gemini AI', 'AppSec'],
+    image: '/media/projects/bug-hunter-1.webp',
+    imageAlt: 'Purple Team Security Hub dashboard screenshot',
+    featured: true,
+    filterGroup: 'sec',
   },
   {
     id: 'pencatat-keuangan-ai',
-    num: '08',
-    tone: 'tone-light',
+    num: '03',
+    tone: 'tone-graphite',
     categoryKey: 'Web App · PWA',
     statusKey: 'Next.js · Supabase · Gemini AI',
     title: 'Catatan Keuangan AI',
@@ -160,11 +92,81 @@ export const PROJECTS: ProjectItem[] = [
     tags: ['Next.js', 'Supabase', 'Gemini AI', 'PWA'],
     image: '/media/projects/pencatat-keuangan-1.webp',
     imageAlt: 'Catatan Keuangan AI personal finance tracker screenshot',
+    featured: true,
+    filterGroup: 'web',
+  },
+  {
+    id: 'game-edukasi-ips',
+    num: '04',
+    tone: 'tone-light',
+    categoryKey: 'Thesis Project',
+    statusKey: 'Unity · Educational Game',
+    title: 'Game Edukasi IPS',
+    descEn:
+      'Chronicles of Nusantara — 2D history educational adventure and quiz game applying Fisher-Yates Shuffle randomization, four mini-games, boss quiz, and teacher dashboard.',
+    descId:
+      'Chronicles of Nusantara — game petualangan dan kuis sejarah IPS dengan algoritma Fisher-Yates Shuffle, empat mini-game, boss quiz, dan dashboard guru.',
+    tags: ['Unity', 'C#', 'Supabase', 'Fisher-Yates'],
+    image: '/media/projects/game-ips-1.webp',
+    imageAlt: 'Game Edukasi IPS — Chronicles of Nusantara screenshot',
+    featured: true,
+    filterGroup: 'game',
+  },
+  {
+    id: 'jam-terakhir',
+    num: '05',
+    tone: 'tone-dark',
+    categoryKey: 'Personal Project',
+    statusKey: 'Roblox Studio · Co-op Horror',
+    title: 'Jam Terakhir',
+    descEn:
+      'Atmospheric Indonesian co-op horror experience built in Roblox Studio featuring multi-chapter progression, randomized roles, and three-place architecture.',
+    descId:
+      'Pengalaman horor co-op bernuansa Indonesia di Roblox Studio dengan progresi multi-bab, peran acak, dan arsitektur tiga place.',
+    tags: ['Roblox Studio', 'Luau', 'GDD'],
+    image: '/media/projects/jam-terakhir-1.webp',
+    imageAlt: 'Jam Terakhir Roblox co-op horror screenshot',
+    featured: true,
+    filterGroup: 'game',
+  },
+  {
+    id: 'manajemen-jasa',
+    num: '06',
+    tone: 'tone-ivory',
+    categoryKey: 'Studio Platform',
+    statusKey: 'Web Application · Order Tracking',
+    title: 'Manajemen Jasa',
+    descEn:
+      'Web service and order-tracking platform for SeinDevStudio featuring service catalog, transparent pricing, and unique order code lookup.',
+    descId:
+      'Platform layanan pembuatan website dan pelacakan pesanan SeinDevStudio dengan katalog layanan, harga transparan, dan kode pelacakan unik.',
+    tags: ['Web App', 'Order Tracking', 'UI/UX'],
+    image: '/media/projects/manajemen-jasa-1.webp',
+    imageAlt: 'Manajemen Jasa SeinDevStudio web platform screenshot',
+    featured: true,
+    filterGroup: 'web',
+  },
+  {
+    id: 'kursusku',
+    num: '07',
+    tone: 'tone-graphite',
+    categoryKey: 'Client Work',
+    statusKey: 'Laravel · Vite',
+    title: 'KursusKu',
+    descEn:
+      'Custom course platform website developed for a client using Laravel and Vite with structured course catalog and registration flow.',
+    descId:
+      'Website platform kursus kustom yang dikembangkan untuk klien menggunakan Laravel dan Vite dengan katalog kursus dan alur pendaftaran.',
+    tags: ['Laravel', 'Vite', 'PHP'],
+    image: '/media/projects/kursusku-1.webp',
+    imageAlt: 'KursusKu course platform website screenshot',
+    featured: false,
+    filterGroup: 'web',
   },
   {
     id: 'template-bauhaus',
-    num: '09',
-    tone: 'tone-dark',
+    num: '08',
+    tone: 'tone-light',
     categoryKey: 'Digital Product',
     statusKey: 'HTML · CSS · GSAP',
     title: 'Template Portofolio: Bauhaus',
@@ -177,11 +179,13 @@ export const PROJECTS: ProjectItem[] = [
     imageAlt: 'Template Portofolio Bauhaus Edition screenshot',
     liveUrl: 'https://lynk.id/seindevstudio/0pg9rpjpegyl',
     liveLabelKey: 'prj_live_product',
+    featured: false,
+    filterGroup: 'product',
   },
   {
     id: 'template-liquid-glass',
-    num: '10',
-    tone: 'tone-ivory',
+    num: '09',
+    tone: 'tone-dark',
     categoryKey: 'Digital Product',
     statusKey: 'HTML · CSS · GSAP',
     title: 'Template Portofolio: Liquid Glass',
@@ -194,11 +198,13 @@ export const PROJECTS: ProjectItem[] = [
     imageAlt: 'Template Portofolio Liquid Glass screenshot',
     liveUrl: 'https://lynk.id/seindevstudio/46nz0jnw75j2',
     liveLabelKey: 'prj_live_product',
+    featured: false,
+    filterGroup: 'product',
   },
   {
     id: 'template-manga',
-    num: '11',
-    tone: 'tone-graphite',
+    num: '10',
+    tone: 'tone-ivory',
     categoryKey: 'Digital Product',
     statusKey: 'HTML · CSS · GSAP',
     title: 'Template Portofolio: Manga',
@@ -211,30 +217,60 @@ export const PROJECTS: ProjectItem[] = [
     imageAlt: 'Template Portofolio Manga Edition screenshot',
     liveUrl: 'https://lynk.id/seindevstudio/5dkzg3ed7o00',
     liveLabelKey: 'prj_live_product',
+    featured: false,
+    filterGroup: 'product',
+  },
+  {
+    id: 'portofolio-archive',
+    num: '11',
+    tone: 'tone-graphite',
+    categoryKey: 'Web Design',
+    statusKey: 'Portfolio Iteration',
+    title: 'Portofolio',
+    descEn:
+      'Earlier developer portfolio iteration showcasing full-stack web engineering, game logic systems, and dark editorial interface styling.',
+    descId:
+      'Iterasi portofolio pengembang sebelumnya yang menampilkan rekayasa web full-stack, sistem logika game, dan antarmuka editorial gelap.',
+    tags: ['Frontend', 'UI Design', 'Responsive'],
+    image: '/media/projects/portofolio-1.webp',
+    imageAlt: 'Portofolio SeinDevStudio earlier web iteration screenshot',
+    featured: false,
+    filterGroup: 'web',
   },
 ];
 
 export const CERTIFICATES: CertificateItem[] = [
   {
+    id: 'cert-cisco-defense-analyst',
+    num: '01 · Cisco · 2026',
+    issuer: 'Cisco Networking Academy',
+    title: 'Cybersecurity Defense Analyst Pathway Exam',
+    pdfPath: '/docs/certificate-cybersecurity-defense-analyst.pdf',
+    thumbImage: '/media/certificates/cert-cisco-defense-analyst.webp',
+  },
+  {
     id: 'cert-mcp',
-    num: '01 · Anthropic',
+    num: '02 · Anthropic',
     issuer: 'Anthropic',
     title: 'Model Context Protocol: Advanced Topics',
     pdfPath: '/docs/certificate-drkxme6wzeyf-1796080157.pdf',
-  },
-  {
-    id: 'cert-claude-101',
-    num: '02 · Anthropic',
-    issuer: 'Anthropic',
-    title: 'Claude 101',
-    pdfPath: '/docs/certificate-p497yizg8usq-1796079576.pdf',
+    thumbImage: '/media/certificates/cert-anthropic-mcp.webp',
   },
   {
     id: 'cert-cisco-cybersecurity',
-    num: '03 · Cisco',
+    num: '03 · Cisco · 2026',
     issuer: 'Cisco Networking Academy',
     title: 'Introduction to Cybersecurity',
     pdfPath: '/docs/certificate-introduction-to-cybersecurity.pdf',
+    thumbImage: '/media/certificates/cert-cisco-cybersecurity.webp',
+  },
+  {
+    id: 'cert-claude-101',
+    num: '04 · Anthropic',
+    issuer: 'Anthropic',
+    title: 'Claude 101',
+    pdfPath: '/docs/certificate-p497yizg8usq-1796079576.pdf',
+    thumbImage: '/media/certificates/cert-anthropic-claude-101.webp',
   },
 ];
 
@@ -246,33 +282,33 @@ export const EXPERTISE_LIST = [
     metaEn: '01 — Interactive Worlds',
     metaId: '01 — Dunia Interaktif',
     descEn:
-      '2D/3D educational games, co-op horror architecture, Augmented Reality, game design documents (GDD), storyboarding, and level design.',
+      '2D/3D educational and stealth games, co-op horror architecture, Augmented Reality, game design documents (GDD), storyboarding, and level design.',
     descId:
-      'Game edukasi 2D/3D, arsitektur horor co-op, Augmented Reality, dokumen desain game (GDD), storyboard, dan desain level.',
-    tags: ['Unity (C#)', 'Roblox Studio (Luau)', 'Godot', 'Construct 3'],
+      'Game edukasi dan stealth 2D/3D, arsitektur horor co-op, Augmented Reality, dokumen desain game (GDD), storyboard, dan desain level.',
+    tags: ['Unity (C#)', 'Roblox Studio (Luau)', 'Three.js', 'Godot', 'Construct 3'],
   },
   {
     key: 'web',
     num: '02',
     label: 'WEB DEV',
-    metaEn: '02 — Custom Web Systems',
-    metaId: '02 — Sistem Web Kustom',
+    metaEn: '02 — Custom Web & AI Systems',
+    metaId: '02 — Sistem Web & AI Kustom',
     descEn:
-      'Custom web platforms, responsive interfaces, and structured backend/frontend engineering tailored to client workflows.',
+      'Custom web platforms, AI-assisted web apps & PWAs, responsive interfaces, and structured backend/frontend engineering tailored to client workflows.',
     descId:
-      'Platform web kustom, antarmuka responsif, dan rekayasa backend/frontend terstruktur sesuai kebutuhan klien.',
-    tags: ['Laravel', 'React', 'Astro', 'Vite', 'PHP'],
+      'Platform web kustom, aplikasi web & PWA bertenaga AI, antarmuka responsif, dan rekayasa backend/frontend terstruktur sesuai kebutuhan klien.',
+    tags: ['Next.js', 'TypeScript', 'Laravel', 'React', 'Astro', 'Supabase', 'Gemini AI'],
   },
   {
     key: 'sec',
     num: '03',
     label: 'BUG HUNTING',
-    metaEn: '03 — Security & Bug Hunting',
-    metaId: '03 — Keamanan & Bug Hunting',
+    metaEn: '03 — Security & Defense',
+    metaId: '03 — Keamanan & Pertahanan',
     descEn:
-      'Bug exploration, web application security testing, and vulnerability analysis to build resilient digital systems.',
+      'Bug exploration, OWASP WSTG web application security testing, defensive analysis, and vulnerability mitigation to build resilient digital systems.',
     descId:
-      'Eksplorasi bug, pengujian keamanan aplikasi web, dan analisis kerentanan untuk membangun sistem digital yang lebih tangguh.',
-    tags: ['Web App Security', 'Bug Hunting', 'Vulnerability Analysis'],
+      'Eksplorasi bug, pengujian keamanan aplikasi web berbasis OWASP WSTG, analisis pertahanan siber, dan mitigasi kerentanan sistem.',
+    tags: ['OWASP WSTG', 'Web App Security', 'SOC Defense', 'Bug Hunting'],
   },
 ] as const;

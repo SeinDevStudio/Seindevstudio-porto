@@ -119,7 +119,7 @@ export function initPortfolio() {
   }
 
   // 3b. Targeted Context Menu Deterrent on Visual Portfolio Media (Preserves forms, copyable text, links)
-  const protectedVisualSelector = '.hero-subject, .about-portrait, .exp-canvas, .prj-visual, .plinth-frame, .hud-signature';
+  const protectedVisualSelector = '.hero-subject, .about-portrait, .exp-canvas, .prj-visual, .archive-visual, .plinth-frame, .hud-signature';
   document.addEventListener('contextmenu', (e) => {
     const target = e.target as HTMLElement | null;
     if (!target) return;
@@ -242,20 +242,30 @@ export function initPortfolio() {
     } catch (_) {}
   });
 
-  // 7. Fullscreen Navigation Menu
+  // 7. Fullscreen Navigation Menu & Smooth Same-Page Anchor Scroll
   const menu = document.getElementById('menuOverlay');
   document.getElementById('menuOpen')?.addEventListener('click', () => menu?.classList.add('open'));
   document.getElementById('menuClose')?.addEventListener('click', () => menu?.classList.remove('open'));
-  menu?.querySelectorAll('a').forEach((a) =>
-    a.addEventListener('click', () => {
-      menu.classList.remove('open');
+  const isHomePath = window.location.pathname === '/' || window.location.pathname === '/index.html';
+  const handleSamePageAnchor = (a: HTMLAnchorElement, closeMenu: boolean) => {
+    a.addEventListener('click', (e) => {
+      if (closeMenu) menu?.classList.remove('open');
       const href = a.getAttribute('href');
-      if (href && lenis) {
-        const target = document.querySelector(href) as HTMLElement | null;
-        if (target) lenis.scrollTo(target);
+      if (!href) return;
+      const hash = href.startsWith('/#') ? href.slice(1) : href.startsWith('#') ? href : null;
+      if (hash && (isHomePath || href.startsWith('#'))) {
+        const target = document.querySelector(hash) as HTMLElement | null;
+        if (target) {
+          e.preventDefault();
+          if (lenis) lenis.scrollTo(target);
+          else target.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' });
+        }
       }
-    })
-  );
+    });
+  };
+  menu?.querySelectorAll<HTMLAnchorElement>('a').forEach((a) => handleSamePageAnchor(a, true));
+  const sigLink = document.getElementById('hudSignature') as HTMLAnchorElement | null;
+  if (sigLink) handleSamePageAnchor(sigLink, false);
 
   // 8. Interactive Expertise Stage
   function updateExpertiseCopy(key: string) {
@@ -332,7 +342,7 @@ export function initPortfolio() {
     const prjRail = document.getElementById('prjRail');
     const railFill = document.getElementById('railFill');
     const railCounter = document.getElementById('railCounter');
-    const totalProjects = PROJECTS.length;
+    const totalProjects = Number(prjRail?.getAttribute('data-count')) || PROJECTS.filter((p) => p.featured).length;
     const totalStr = String(totalProjects).padStart(2, '0');
 
     if (prjOuter && prjRail) {
@@ -364,11 +374,14 @@ export function initPortfolio() {
   const modal = document.getElementById('certModal');
   const mFrame = document.getElementById('certModalFrame') as HTMLIFrameElement | null;
   const mTitle = document.getElementById('certModalTitle');
+  const mPdfLink = document.getElementById('certModalPdfLink') as HTMLAnchorElement | null;
 
   document.querySelectorAll<HTMLElement>('[data-cert]').forEach((b) => {
     b.addEventListener('click', () => {
+      const src = b.getAttribute('data-src') ?? '';
       if (mTitle) mTitle.textContent = b.getAttribute('data-cert') ?? 'Certificate';
-      if (mFrame) mFrame.src = b.getAttribute('data-src') ?? '';
+      if (mFrame) mFrame.src = src;
+      if (mPdfLink) mPdfLink.href = src || '#';
       modal?.classList.add('open');
     });
   });
@@ -376,6 +389,7 @@ export function initPortfolio() {
   const closeModal = () => {
     modal?.classList.remove('open');
     if (mFrame) mFrame.src = '';
+    if (mPdfLink) mPdfLink.href = '#';
   };
   document.getElementById('certModalClose')?.addEventListener('click', closeModal);
   modal?.addEventListener('click', (e) => {
@@ -387,4 +401,22 @@ export function initPortfolio() {
       menu?.classList.remove('open');
     }
   });
+
+  // 12. Archive Page Category Filters (/projects)
+  const filterBtns = document.querySelectorAll<HTMLButtonElement>('.archive-filter');
+  const archiveCards = document.querySelectorAll<HTMLElement>('.archive-card');
+  if (filterBtns.length && archiveCards.length) {
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const group = btn.getAttribute('data-filter') || 'all';
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        archiveCards.forEach((card) => {
+          const matches = group === 'all' || card.getAttribute('data-group') === group;
+          card.classList.toggle('is-hidden', !matches);
+        });
+        ScrollTrigger.refresh();
+      });
+    });
+  }
 }

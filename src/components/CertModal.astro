@@ -1,8 +1,11 @@
 <div class="modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
   <div class="modal-box">
-    <div style="display:flex; justify-content:space-between; align-items:center;">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
       <span class="mono" id="certModalTitle">Certificate</span>
-      <button class="btn-surface" id="certModalClose" type="button" data-i18n="ui_close">Close</button>
+      <div style="display:flex; gap:8px; align-items:center;">
+        <a class="btn-surface" id="certModalPdfLink" href="#" target="_blank" rel="noopener noreferrer" data-i18n="cert_open_pdf">Open PDF ↗</a>
+        <button class="btn-surface" id="certModalClose" type="button" data-i18n="ui_close">Close</button>
+      </div>
     </div>
     <iframe class="modal-frame" id="certModalFrame" title="Certificate Preview"></iframe>
   </div>

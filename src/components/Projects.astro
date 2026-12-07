@@ -1,16 +1,17 @@
 ---
 import { PROJECTS } from '../data/portfolio';
-const totalStr = String(PROJECTS.length).padStart(2, '0');
+const featuredProjects = PROJECTS.filter((p) => p.featured);
+const totalStr = String(featuredProjects.length).padStart(2, '0');
 ---
 <section id="projects" class="projects-outer replay-sec">
   <div class="projects-sticky" id="projectsSticky">
     <div class="projects-head">
       <span class="mono" data-i18n="prj_tag">04 — Selected Works</span>
-      <span class="mono" data-i18n="prj_hint">Scroll to explore projects</span>
+      <span class="mono" data-i18n="prj_hint">Scroll to explore featured works</span>
     </div>
 
-    <div class="projects-rail" id="prjRail" data-count={PROJECTS.length}>
-      {PROJECTS.map((p) => (
+    <div class="projects-rail" id="prjRail" data-count={featuredProjects.length}>
+      {featuredProjects.map((p) => (
         <article class={`prj-scene ${p.tone}`}>
           <div class="prj-visual">
             <div class="prj-grid-bg"></div>
@@ -63,7 +64,10 @@ const totalStr = String(PROJECTS.length).padStart(2, '0');
 
     <div class="projects-foot">
       <span class="mono" id="railCounter">01 of {totalStr}</span>
-      <div class="rail-track"><div class="rail-fill" id="railFill"></div></div>
+      <div class="projects-foot-actions">
+        <div class="rail-track"><div class="rail-fill" id="railFill"></div></div>
+        <a href="/projects" class="btn-surface prj-all-btn magnetic" data-i18n="prj_view_all">View All Projects ({PROJECTS.length}) →</a>
+      </div>
     </div>
   </div>
 </section>

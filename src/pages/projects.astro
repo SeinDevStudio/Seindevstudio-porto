@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HudNav from '../components/HudNav.astro';
+import { PROJECTS, SITE_META } from '../data/portfolio';
+---
+<BaseLayout
+  title={`All Projects — ${SITE_META.brand}`}
+  description={`Complete project archive of ${SITE_META.owner} (${SITE_META.brand}) — Games, AI & Web Applications, Cyber Security, and Digital Templates.`}
+>
+  <HudNav />
+  <main id="main-content" class="archive-page">
+    <section id="top" class="archive-hero replay-sec is-visible">
+      <div class="archive-inner">
+        <div class="archive-topbar anim-up d1">
+          <a href="/#projects" class="btn-surface magnetic" data-i18n="prj_back_home">← Back to Home</a>
+          <span class="mono" style="color:var(--prj-muted);" data-i18n="prj_page_tag">Complete Archive · 11 Works</span>
+        </div>
+
+        <h1 class="archive-title">
+          <span class="anim-line-wrap"><span class="anim-line d1" data-i18n="prj_page_title">ALL PROJECTS.</span></span>
+        </h1>
+        <p class="archive-sub anim-up d2" data-i18n="prj_page_sub">
+          Ranked from flagship interactive systems, AI &amp; security platforms, client builds, to digital products.
+        </p>
+
+        <div class="archive-filters anim-up d3" role="group" aria-label="Filter projects by category">
+          <button type="button" class="btn-surface archive-filter active" data-filter="all" data-i18n="filter_all">All ({PROJECTS.length})</button>
+          <button type="button" class="btn-surface archive-filter" data-filter="game" data-i18n="filter_game">Game Dev</button>
+          <button type="button" class="btn-surface archive-filter" data-filter="web" data-i18n="filter_web">Web &amp; AI</button>
+          <button type="button" class="btn-surface archive-filter" data-filter="sec" data-i18n="filter_sec">Cyber Security</button>
+          <button type="button" class="btn-surface archive-filter" data-filter="product" data-i18n="filter_product">Digital Products</button>
+        </div>
+
+        <div class="archive-grid" id="archiveGrid">
+          {PROJECTS.map((p) => (
+            <article class={`archive-card ${p.tone}`} data-group={p.filterGroup}>
+              <div class="archive-visual">
+                <div class="prj-grid-bg"></div>
+                <span class="mono prj-visual-badge">{p.num} · {p.categoryKey}</span>
+                {p.liveUrl ? (
+                  <a
+                    class="prj-media-frame prj-media-link"
+                    href={p.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Open ${p.title}`}
+                  >
+                    <img class="prj-photo" src={p.image} alt={p.imageAlt} loading="lazy" />
+                  </a>
+                ) : (
+                  <div class="prj-media-frame">
+                    <img class="prj-photo" src={p.image} alt={p.imageAlt} loading="lazy" />
+                  </div>
+                )}
+              </div>
+
+              <div class="archive-body">
+                <div>
+                  <span class="mono">{p.statusKey}</span>
+                  <h2 class="archive-card-title">{p.title}</h2>
+                  <p class="prj-desc" data-en={p.descEn} data-id={p.descId}>{p.descEn}</p>
+                </div>
+                <div>
+                  <div class="tags">
+                    {p.tags.map((tag) => <span class="tag">{tag}</span>)}
+                  </div>
+                  {p.liveUrl && (
+                    <div class="prj-actions">
+                      <a
+                        class="btn-surface prj-live-btn"
+                        href={p.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-i18n={p.liveLabelKey ?? 'prj_live_play'}
+                      >
+                        {p.liveLabelKey === 'prj_live_product' ? 'View Product ↗' : 'Play Live ↗'}
+                      </a>
+                    </div>
+                  )}
+                </div>
+              </div>
+              <span class="prj-num">{p.num}</span>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mono">
+    <span>© {SITE_META.year} {SITE_META.brand} — {SITE_META.tagline}</span>
+    <a href="#top" class="btn-surface" style="min-height:36px; padding:6px 14px;" data-i18n="ui_top">Top ↑</a>
+  </footer>
+
+  <script>
+    import { initPortfolio } from '../scripts/motion';
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initPortfolio, { once: true });
+    } else {
+      initPortfolio();
+    }
+  </script>
+</BaseLayout>
