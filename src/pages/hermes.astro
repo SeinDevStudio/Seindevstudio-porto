@@ -1,0 +1,347 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HudNav from '../components/HudNav.astro';
+import { SITE_META } from '../data/portfolio';
+---
+<BaseLayout
+  title={`SeinDevStudio Hermes — ${SITE_META.brand}`}
+  description="Official application information page for SeinDevStudio Hermes (Bahasa Indonesia & English): internal AI agent coordination, operational automation, workflow management, reporting, and authorized Google API integrations."
+>
+  <HudNav />
+  <main id="main-content" class="legal-page">
+    <section id="top" class="legal-hero replay-sec is-visible">
+      <div class="legal-inner">
+        <div class="legal-topbar">
+          <a href="/" class="btn-surface magnetic">← Back to Home</a>
+          <span class="mono legal-eyebrow">Official Application Information · ID / EN</span>
+        </div>
+
+        <h1 class="legal-title">SEINDEVSTUDIO HERMES.</h1>
+        <p class="legal-subtitle">
+          Sistem AI agent internal milik SeinDevStudio untuk koordinasi agent, otomasi operasional, pengelolaan workflow, pelaporan, dan integrasi layanan terotorisasi.
+        </p>
+
+        <nav class="legal-tabs" aria-label="Application legal and language links">
+          <a href="#bahasa-indonesia" class="btn-surface">Bahasa Indonesia</a>
+          <a href="#english-version" class="btn-surface">English Version</a>
+          <a href="/privacy" class="btn-surface">Privacy Policy</a>
+          <a href="/terms" class="btn-surface">Terms of Service</a>
+        </nav>
+
+        <article class="legal-content">
+          <section id="bahasa-indonesia">
+            <h2>Bagian I — Bahasa Indonesia</h2>
+            <h3>1. Identitas Aplikasi</h3>
+            <p>
+              <strong>SeinDevStudio Hermes</strong> adalah sistem AI agent dan otomasi operasional internal yang dikembangkan dan dioperasikan secara eksklusif oleh
+              <strong>SeinDevStudio</strong> (Usaha Mandiri / Individu — Muhammad Husein Al Hafidz, Bukittinggi, Indonesia).
+            </p>
+            <ul>
+              <li><strong>Nama Aplikasi:</strong> SeinDevStudio Hermes</li>
+              <li><strong>Pengelola:</strong> SeinDevStudio (Muhammad Husein Al Hafidz)</li>
+              <li><strong>Domain Resmi:</strong> <code>https://portfolio.seindevstudio.web.id</code></li>
+              <li><strong>Email Kontak Resmi:</strong> <a href="mailto:seindevstudio@gmail.com">seindevstudio@gmail.com</a></li>
+              <li><strong>Dokumen Kepatuhan:</strong> <a href="/privacy">Privacy Policy (/privacy)</a> · <a href="/terms">Terms of Service (/terms)</a></li>
+            </ul>
+          </section>
+
+          <section>
+            <h3>2. Tujuan dan Ruang Lingkup Aplikasi</h3>
+            <p>SeinDevStudio Hermes dirancang khusus untuk mendukung operasional internal SeinDevStudio, mencakup:</p>
+            <ul>
+              <li><strong>Koordinasi Agent:</strong> Menyelaraskan alur kerja antar-peran internal (eksekutif, pemrograman, bisnis, penjualan, pemasaran, produksi konten, dan operasional).</li>
+              <li><strong>Otomasi Operasional &amp; Pengelolaan Workflow:</strong> Menjalankan pemeriksaan terjadwal, sinkronisasi status pekerjaan, dan gerbang persetujuan internal sebelum tindakan eksternal.</li>
+              <li><strong>Pelaporan (Reporting):</strong> Menyusun ringkasan status operasional, metrik performa, dan rekap aktivitas untuk pengelola.</li>
+              <li><strong>Integrasi Layanan Terotorisasi:</strong> Menghubungkan layanan internal milik SeinDevStudio secara aman dan terbatas.</li>
+            </ul>
+            <p>
+              <strong>Penting:</strong> SeinDevStudio Hermes adalah sistem internal. Aplikasi ini <strong>tidak</strong> dibuka untuk publik sebagai layanan multi-tenant,
+              <strong>tidak</strong> melayani pelanggan akhir untuk menghubungkan akun pihak ketiga, dan <strong>tidak</strong> mengakses akun Google milik pelanggan atau pihak ketiga mana pun.
+            </p>
+          </section>
+
+          <section>
+            <h3>3. Penggunaan Integrasi Google (Khusus Akun Internal SeinDevStudio)</h3>
+            <p>
+              Seluruh integrasi Google pada SeinDevStudio Hermes hanya digunakan untuk kebutuhan operasional akun Google milik SeinDevStudio sendiri
+              (<code>seindevstudio@gmail.com</code>), dengan ruang lingkup sebagai berikut:
+            </p>
+            <div class="legal-table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Layanan Google</th>
+                    <th>Scope yang Digunakan</th>
+                    <th>Tujuan Penggunaan Aktual</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Gmail</strong></td>
+                    <td><code>gmail.readonly</code>, <code>gmail.compose</code></td>
+                    <td>Membaca email masuk secara baca-saja dan menyusun draf balasan email. Pengiriman email otomatis tidak diaktifkan; setiap pengiriman memerlukan tindakan pengelola.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Google Drive</strong></td>
+                    <td><code>drive.file</code></td>
+                    <td>Mengelola file Drive yang dibuat atau dibuka secara eksplisit oleh aplikasi untuk kebutuhan dokumentasi dan arsip kerja internal.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Google Docs &amp; Sheets</strong></td>
+                    <td><code>documents</code>, <code>spreadsheets</code></td>
+                    <td>Membaca dan menulis dokumen kerja internal serta menyusun rekap operasional dan pesanan di Google Sheets.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Google Calendar</strong></td>
+                    <td><code>calendar.events</code></td>
+                    <td>Membaca dan mengelola jadwal acara operasional internal pada kalender milik pengelola.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>YouTube</strong></td>
+                    <td><code>youtube.upload</code>, <code>youtube.force-ssl</code>, <code>youtube.readonly</code>, <code>yt-analytics.readonly</code></td>
+                    <td>Mengunggah video, thumbnail, dan metadata ke kanal resmi milik SeinDevStudio setelah persetujuan internal, serta membaca statistik dan analitik kanal secara baca-saja.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Google Analytics</strong></td>
+                    <td><code>analytics.readonly</code></td>
+                    <td>Membaca metrik trafik website portofolio (<code>https://portfolio.seindevstudio.web.id</code>) secara agregat dan baca-saja untuk pelaporan performa.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Google Search Console</strong></td>
+                    <td><code>webmasters.readonly</code></td>
+                    <td>Membaca data performa pencarian dan indeksasi untuk website resmi milik SeinDevStudio secara agregat dan baca-saja.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="legal-muted" style="margin-top: 12px;">
+              Penggunaan data dari Google API oleh SeinDevStudio Hermes mematuhi
+              <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+              termasuk persyaratan <strong>Limited Use</strong>. Data Google tidak dijual, tidak digunakan untuk iklan, dan tidak digunakan untuk melatih model AI umum.
+            </p>
+          </section>
+
+          <section id="english-version">
+            <h2>Part II — English Version (Google OAuth &amp; Branding Verification)</h2>
+            <h3>1. Application Overview</h3>
+            <p>
+              <strong>SeinDevStudio Hermes</strong> is an internal AI agent and operational automation system built and operated exclusively by
+              <strong>SeinDevStudio</strong> (Sole Proprietor: Muhammad Husein Al Hafidz, Bukittinggi, Indonesia).
+            </p>
+            <ul>
+              <li><strong>Application Name:</strong> SeinDevStudio Hermes</li>
+              <li><strong>Operator:</strong> SeinDevStudio (Muhammad Husein Al Hafidz)</li>
+              <li><strong>Official Website:</strong> <code>https://portfolio.seindevstudio.web.id</code></li>
+              <li><strong>Official Contact:</strong> <a href="mailto:seindevstudio@gmail.com">seindevstudio@gmail.com</a></li>
+              <li><strong>Legal Documents:</strong> <a href="/privacy">Privacy Policy (/privacy)</a> · <a href="/terms">Terms of Service (/terms)</a></li>
+            </ul>
+          </section>
+
+          <section>
+            <h3>2. Purpose &amp; Internal-Only Scope</h3>
+            <p>SeinDevStudio Hermes is used strictly for SeinDevStudio's own internal operations:</p>
+            <ul>
+              <li><strong>Agent Coordination:</strong> Coordinating internal workflows across executive, engineering, business, sales, marketing, content creation, and operations functions.</li>
+              <li><strong>Operational Automation &amp; Workflow Management:</strong> Running scheduled checks, tracking task state, and enforcing internal approval gates before external actions.</li>
+              <li><strong>Reporting:</strong> Compiling operational status summaries, performance metrics, and activity digests for the operator.</li>
+              <li><strong>Authorized Service Integration:</strong> Connecting SeinDevStudio's own authorized accounts and internal tools.</li>
+            </ul>
+            <p>
+              <strong>Non-Customer Scope:</strong> SeinDevStudio Hermes is strictly an internal system. It does <strong>not</strong> serve external customers as a multi-tenant SaaS application and does <strong>not</strong> access, collect, or process Google accounts belonging to customers or third parties.
+            </p>
+          </section>
+
+          <section>
+            <h3>3. Google API Usage (SeinDevStudio's Own Account Only)</h3>
+            <p>
+              All Google API integrations in SeinDevStudio Hermes operate solely on SeinDevStudio's own authorized Google account
+              (<code>seindevstudio@gmail.com</code>) using the following scopes:
+            </p>
+            <ul>
+              <li><strong>Gmail (<code>gmail.readonly</code>, <code>gmail.compose</code>):</strong> Read-only email inspection and local-gated email draft creation. Automatic email sending is disabled; sending requires manual operator action.</li>
+              <li><strong>Google Drive (<code>drive.file</code>):</strong> Managing Drive files explicitly created or opened by the application for internal records.</li>
+              <li><strong>Google Docs &amp; Sheets (<code>documents</code>, <code>spreadsheets</code>):</strong> Reading and updating internal documents and operational/order recaps in Google Sheets.</li>
+              <li><strong>Google Calendar (<code>calendar.events</code>):</strong> Reading and managing internal operational schedule events on the operator's calendar.</li>
+              <li><strong>YouTube (<code>youtube.upload</code>, <code>youtube.force-ssl</code>, <code>youtube.readonly</code>, <code>yt-analytics.readonly</code>):</strong> Uploading approved videos, thumbnails, and metadata to SeinDevStudio's own channel, and retrieving read-only channel/video analytics.</li>
+              <li><strong>Google Analytics (<code>analytics.readonly</code>):</strong> Read-only retrieval of aggregate website traffic metrics for <code>https://portfolio.seindevstudio.web.id</code>.</li>
+              <li><strong>Google Search Console (<code>webmasters.readonly</code>):</strong> Read-only retrieval of aggregate search performance data for SeinDevStudio's verified website property.</li>
+            </ul>
+            <p class="legal-muted" style="margin-top: 12px;">
+              SeinDevStudio Hermes adheres to the
+              <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+              including the <strong>Limited Use</strong> requirements. Google API data is never sold, used for advertising, or used to train generalized AI/ML models.
+            </p>
+          </section>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mono legal-footer">
+    <span>© {SITE_META.year} {SITE_META.brand} — SeinDevStudio Hermes Official Info</span>
+    <nav class="legal-footer-nav" aria-label="Legal footer links">
+      <a href="/">Home</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="/data-deletion">Data Deletion</a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <a href="#top" class="btn-surface" style="min-height:36px; padding:6px 14px;">Top ↑</a>
+  </footer>
+
+  <script>
+    import { initPortfolio } from '../scripts/motion';
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initPortfolio, { once: true });
+    } else {
+      initPortfolio();
+    }
+  </script>
+</BaseLayout>
+
+<style>
+  .legal-page {
+    background: var(--prj-bg);
+    color: var(--prj-fg);
+    min-height: 100vh;
+    transition: background-color 0.45s, color 0.45s;
+  }
+
+  .legal-hero {
+    padding: clamp(110px, 14vh, 150px) var(--px) clamp(72px, 10vh, 110px);
+  }
+
+  .legal-inner {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .legal-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .legal-eyebrow {
+    color: var(--prj-muted);
+  }
+
+  .legal-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(44px, 7.5vw, 96px);
+    line-height: 0.9;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+  }
+
+  .legal-subtitle {
+    color: var(--prj-muted);
+    font-size: 16px;
+    line-height: 1.65;
+    max-width: 66ch;
+    margin-top: 16px;
+  }
+
+  .legal-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 28px 0 24px;
+  }
+
+  .legal-content {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .legal-content :global(section) {
+    border-top: 1px solid var(--prj-border);
+    padding-top: 24px;
+  }
+
+  .legal-content :global(h2) {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(24px, 3vw, 32px);
+    line-height: 1.05;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    margin-bottom: 12px;
+  }
+
+  .legal-content :global(h3) {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 16px;
+    margin: 16px 0 8px;
+  }
+
+  .legal-content :global(p),
+  .legal-content :global(li) {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--prj-fg);
+  }
+
+  .legal-content :global(ul),
+  .legal-content :global(ol) {
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .legal-content :global(.legal-muted) {
+    color: var(--prj-muted);
+  }
+
+  .legal-content :global(.legal-table-wrap) {
+    overflow-x: auto;
+    margin-top: 12px;
+  }
+
+  .legal-content :global(table) {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+
+  .legal-content :global(th),
+  .legal-content :global(td) {
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--prj-border);
+    vertical-align: top;
+  }
+
+  .legal-content :global(th) {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--prj-muted);
+  }
+
+  .legal-footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .legal-footer-nav a {
+    color: var(--contact-fg);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s;
+  }
+
+  .legal-footer-nav a:hover {
+    border-bottom-color: currentColor;
+  }
+</style>
