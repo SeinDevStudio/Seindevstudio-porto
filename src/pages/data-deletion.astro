@@ -1,0 +1,67 @@
+---
+import LegalLayout from '../layouts/LegalLayout.astro';
+---
+<LegalLayout
+  title="Data Deletion Request"
+  description="Instructions for requesting data deletion and revoking OAuth access for SeinDevStudio integrations (Google, TikTok, Meta, Lynk.id)."
+  eyebrow="Legal · Data Deletion"
+  heading="DATA DELETION."
+  subtitle="Panduan resmi untuk meminta penghapusan data serta mencabut izin akses OAuth pada layanan Google, TikTok, dan Meta."
+  activePath="/data-deletion"
+>
+  <section>
+    <h2>1. Cara Mengajukan Permintaan Penghapusan Data</h2>
+    <p>
+      Jika Anda pernah berinteraksi dengan layanan publik SeinDevStudio (seperti pembelian produk digital melalui Lynk.id atau komunikasi dukungan) dan ingin meminta penghapusan data pribadi Anda, silakan kirimkan permintaan melalui kanal resmi pada halaman <a href="/contact">Contact &amp; Support</a>.
+    </p>
+    <ul>
+      <li><strong>Email Resmi:</strong> <a href="mailto:seindevstudio@gmail.com">seindevstudio@gmail.com</a></li>
+      <li><strong>WhatsApp Resmi:</strong> <a href="https://wa.me/6282371734112" target="_blank" rel="noopener noreferrer">+62 823-7173-4112</a></li>
+      <li><strong>Waktu Tanggapan Awal:</strong> Maksimal <strong>3 hari kerja</strong> setelah permintaan diterima.</li>
+      <li><strong>Target Penyelesaian:</strong> Maksimal <strong>30 hari kalender</strong> setelah identitas dan permintaan selesai diverifikasi.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. Informasi yang Perlu Disertakan untuk Verifikasi</h2>
+    <p>
+      Untuk mencegah penghapusan data oleh pihak yang tidak berwenang, setiap permintaan akan melalui proses verifikasi identitas terlebih dahulu dengan menyertakan:
+    </p>
+    <ol>
+      <li>Nama atau identitas akun yang digunakan saat bertransaksi atau berkomunikasi.</li>
+      <li>Alamat email atau nomor kontak yang terdaftar pada transaksi/interaksi terkait.</li>
+      <li>Jenis layanan atau platform asal data (misalnya Lynk.id, Google, Meta, TikTok, atau WhatsApp) serta nomor referensi pesanan jika ada.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>3. Cara Mencabut Izin OAuth Secara Mandiri</h2>
+    <p>
+      Untuk integrasi berbasis OAuth (Google, TikTok, dan Meta), pemilik akun dapat mencabut izin akses kapan saja secara langsung melalui pengaturan platform masing-masing:
+    </p>
+    <ul>
+      <li>
+        <strong>Google Account (Workspace, Gmail, YouTube, GA4, Search Console):</strong>
+        Buka pengaturan <em>Google Account &gt; Security &gt; Your connections to third-party apps &amp; services</em>, pilih aplikasi SeinDevStudio, lalu pilih opsi hapus seluruh koneksi.
+      </li>
+      <li>
+        <strong>TikTok (jika diaktifkan):</strong>
+        Buka aplikasi TikTok, masuk ke <em>Settings and privacy &gt; Security and permissions &gt; Apps and services</em>, lalu cabut akses aplikasi terkait.
+      </li>
+      <li>
+        <strong>Meta (Facebook &amp; Instagram Business / WhatsApp):</strong>
+        Buka <em>Meta Account Center / Business Integrations</em> pada akun Facebook atau Instagram Anda, pilih aplikasi/integrasi terkait, lalu klik <em>Remove</em>.
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Pelaksanaan Teknis dan Pengecualian Kewajiban Hukum</h2>
+    <p>
+      Saat ini belum tersedia mekanisme penghapusan otomatis bagi pengguna akhir. Penghapusan atau anonimisasi data yang tersimpan pada database Supabase maupun SQLite lokal dilakukan <strong>secara manual oleh administrator</strong> setelah permintaan pengguna selesai diverifikasi.
+    </p>
+    <p>
+      Sebagian data transaksi dapat tetap dipertahankan secara terbatas apabila masih wajib disimpan berdasarkan hukum yang berlaku, kebutuhan bukti transaksi, pembukuan yang sah, atau penyelesaian sengketa.
+    </p>
+  </section>
+</LegalLayout>

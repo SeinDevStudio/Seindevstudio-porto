@@ -1,0 +1,190 @@
+---
+import LegalLayout from '../layouts/LegalLayout.astro';
+---
+<LegalLayout
+  title="Privacy Policy"
+  description="Privacy Policy and Data Protection notice for SeinDevStudio website, digital products, and authorized platform integrations."
+  eyebrow="Legal · Privacy Policy"
+  heading="PRIVACY POLICY."
+  subtitle="Kebijakan Privasi dan Perlindungan Data untuk layanan publik SeinDevStudio serta integrasi platform yang diotorisasi."
+  activePath="/privacy"
+>
+  <section>
+    <h2>1. Identitas Pengendali Data</h2>
+    <p>
+      Halaman ini dikelola oleh <strong>SeinDevStudio</strong> sebagai usaha mandiri perorangan (bukan badan hukum atau perusahaan besar) melalui domain resmi
+      <code>https://portfolio.seindevstudio.web.id</code>.
+    </p>
+    <ul>
+      <li><strong>Nama Pengelola:</strong> Muhammad Husein Al Hafidz</li>
+      <li><strong>Bentuk Pengelolaan:</strong> Usaha Mandiri / Individu</li>
+      <li><strong>Domisili:</strong> Bukittinggi, Indonesia</li>
+      <li><strong>Email Privasi &amp; Dukungan:</strong> <a href="mailto:seindevstudio@gmail.com">seindevstudio@gmail.com</a></li>
+      <li><strong>WhatsApp:</strong> <a href="https://wa.me/6282371734112" target="_blank" rel="noopener noreferrer">+62 823-7173-4112</a></li>
+      <li><strong>Tanggal Berlaku:</strong> 16 Desember 2026</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. Ruang Lingkup Layanan Publik dan Operasional Internal</h2>
+    <p>
+      SeinDevStudio memisahkan secara tegas antara layanan yang dapat diakses publik dan integrasi operasional internal:
+    </p>
+    <ul>
+      <li>
+        <strong>Layanan Publik:</strong> Website portofolio di <code>https://portfolio.seindevstudio.web.id</code>, halaman informasi legal, serta penjualan produk digital melalui etalase resmi di <strong>Lynk.id</strong>.
+      </li>
+      <li>
+        <strong>Operasional Internal (Sistem Hermes):</strong> Kumpulan skrip dan profil internal (<code>SeinExecutive</code>, <code>SeinProgramming</code>, <code>SeinBusiness</code>, <code>SeinContentCreator</code>, <code>SeinMarketing</code>, <code>SeinSales</code>, <code>SeinOperations</code>) yang hanya digunakan untuk operasional mandiri SeinDevStudio oleh pengelola dengan persetujuan eksplisit pemilik akun.
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Jenis Data yang Diproses</h2>
+    <div class="legal-table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Sumber / Layanan</th>
+            <th>Data yang Diproses</th>
+            <th>Status Operasional</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Website Portofolio (Vercel)</strong></td>
+            <td>Preferensi tampilan tema dan bahasa pada penyimpanan lokal browser (<code>localStorage</code>). Tidak ada akun login pengguna publik.</td>
+            <td>Aktif (Publik)</td>
+          </tr>
+          <tr>
+            <td><strong>Lynk.id &amp; Database Pesanan</strong></td>
+            <td>Data transaksi produk digital dari webhook/API Lynk.id: nama pembeli, email pembeli, rincian item, total pembayaran, referensi transaksi, serta parameter kampanye (<code>utm_source</code>, <code>utm_medium</code>, <code>utm_campaign</code>).</td>
+            <td>Aktif (Publik via Lynk.id; Edge Functions Supabase <code>lynk-webhook</code> dan <code>lynk-sync</code> berstatus ACTIVE v1, sedangkan verifikasi Merchant Key dan uji transaksi E2E pertama masih belum selesai)</td>
+          </tr>
+          <tr>
+            <td><strong>Google Workspace &amp; Gmail</strong></td>
+            <td>Pembacaan pesan, pembuatan draf email (pengiriman email otomatis diblokir di lapisan skrip), file Drive yang dibuat aplikasi, Docs, Sheets, dan acara Calendar milik akun internal terotorisasi.</td>
+            <td>Internal (Mode OAuth Testing)</td>
+          </tr>
+          <tr>
+            <td><strong>YouTube (Creator &amp; Analytics)</strong></td>
+            <td>Unggahan video, thumbnail, metadata video, serta statistik kanal dan performa video secara baca-saja.</td>
+            <td>Internal (Mode OAuth Testing)</td>
+          </tr>
+          <tr>
+            <td><strong>Google Analytics 4 &amp; Search Console</strong></td>
+            <td>Metrik performa situs dan kata kunci pencarian secara agregat dan baca-saja untuk properti milik sendiri.</td>
+            <td>Internal (Mode OAuth Testing)</td>
+          </tr>
+          <tr>
+            <td><strong>Meta (Facebook Page, Instagram Business &amp; Media Staging)</strong></td>
+            <td>Publikasi konten terotorisasi ke akun bisnis resmi, metrik insight organik baca-saja, serta penyimpanan file media sementara di server staging sebelum diteruskan ke Meta.</td>
+            <td>Internal (Aktif Organik)</td>
+          </tr>
+          <tr>
+            <td><strong>TikTok Content Posting API v2</strong></td>
+            <td>Token OAuth PKCE dan berkas/metadata video untuk draf atau unggahan konten ke akun yang memberi izin.</td>
+            <td>Tahap Pengembangan / Ditunda (Belum Aktif Publik)</td>
+          </tr>
+          <tr>
+            <td><strong>WhatsApp Business Cloud API &amp; CRM</strong></td>
+            <td>Nomor telepon format E.164, isi draf pesan template, serta data prospek bisnis (nama, perusahaan, kontak, sumber) untuk komunikasi yang disetujui.</td>
+            <td>Lokal Terbatas (Belum Aktif Produksi)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>4. Tujuan dan Dasar Pemrosesan</h2>
+    <ul>
+      <li>Memproses dan mencatat pesanan produk digital yang dilakukan pembeli melalui Lynk.id.</li>
+      <li>Menjawab pertanyaan dukungan atau permintaan bisnis yang diajukan pengguna secara langsung.</li>
+      <li>Mengelola publikasi konten resmi dan menganalisis performa kanal milik SeinDevStudio secara agregat.</li>
+      <li>Menjalankan persetujuan internal sebelum tindakan berdampak (publikasi, pengiriman pesan, atau perubahan infrastruktur).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. Integrasi Pihak Ketiga</h2>
+    <p>
+      SeinDevStudio menggunakan layanan pihak ketiga resmi berikut sesuai ruang lingkup masing-masing:
+    </p>
+    <ul>
+      <li><strong>Vercel Inc.</strong> untuk hosting statis website portofolio dan halaman legal.</li>
+      <li><strong>Google LLC</strong> untuk Google Workspace, Gmail, YouTube Data &amp; Analytics API, Google Analytics 4, Google Search Console, serta Google Fonts.</li>
+      <li><strong>Meta Platforms, Inc.</strong> untuk Facebook Page, Instagram Business API, dan WhatsApp Business Cloud API.</li>
+      <li><strong>TikTok / ByteDance</strong> untuk integrasi TikTok Developer &amp; Content Posting API v2 (saat diaktifkan).</li>
+      <li><strong>Lynk.id</strong> sebagai platform storefront dan pemrosesan transaksi produk digital.</li>
+      <li><strong>Supabase</strong> untuk penyimpanan terisolasi event transaksi pada skema khusus dengan Row Level Security.</li>
+    </ul>
+    <p class="legal-muted">
+      SeinDevStudio tidak menjual data pribadi pengguna kepada pihak ketiga mana pun.
+    </p>
+
+    <h3>Kepatuhan Google API Services User Data Policy (Limited Use)</h3>
+    <p>
+      Penggunaan dan pemindahan informasi yang diterima dari Google API oleh integrasi SeinDevStudio ke aplikasi lain tunduk pada
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+      termasuk persyaratan <strong>Limited Use</strong>. Data yang diakses melalui Google Workspace, Gmail, YouTube, Google Analytics 4, dan Google Search Console hanya digunakan untuk kebutuhan operasional internal yang diotorisasi dan tidak digunakan untuk periklanan pihak ketiga.
+    </p>
+  </section>
+
+  <section>
+    <h2>6. Penyimpanan dan Masa Retensi Data</h2>
+    <ul>
+      <li>
+        <strong>Media Staging Meta:</strong> File media sementara yang diunggah ke endpoint staging dihapus otomatis maksimal dalam <strong>24 jam</strong> (86.400 detik) sesuai konfigurasi server staging.
+      </li>
+      <li>
+        <strong>Token OAuth &amp; Kredensial Integrasi:</strong> Disimpan terisolasi di lingkungan lokal terproteksi di luar repositori kode dan hanya bertahan selama integrasi diotorisasi atau hingga dicabut.
+      </li>
+      <li>
+        <strong>Data Transaksi (Lynk.id &amp; Pesanan):</strong> Disimpan selama diperlukan untuk bukti transaksi, pembukuan, dan pemenuhan kewajiban hukum yang berlaku.
+      </li>
+      <li>
+        <strong>Data Prospek &amp; CRM:</strong> Ditinjau secara berkala dan dihapus atau dianonimkan ketika tidak lagi diperlukan.
+      </li>
+      <li>
+        <strong>Log Sistem:</strong> Ditargetkan disimpan maksimal <strong>90 hari</strong>, kecuali diperlukan lebih lama untuk investigasi keamanan atau kewajiban hukum. <em>Catatan: mekanisme penghapusan otomatis terjadwal belum diimplementasikan sehingga pembersihan dilakukan secara berkala oleh pengelola.</em>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>7. Keamanan dan Kontrol Akses</h2>
+    <ul>
+      <li>Seluruh akses website publik dilayani melalui protokol HTTPS.</li>
+      <li>Kredensial setiap layanan dipisahkan berdasarkan direktori konfigurasi per profil operasional internal dan tidak pernah disimpan di repositori Git publik. Pemisahan ini merupakan tata kelola jalur konfigurasi (bukan isolasi akun sistem operasi), karena lingkungan Windows saat ini masih berjalan di bawah satu akun OS yang sama.</li>
+      <li>Basis data Supabase untuk event webhook Lynk.id menerapkan <em>Row Level Security</em> tertutup (menolak akses anonim dan publik).</li>
+      <li>Operasi berisiko tinggi (seperti publikasi konten, pengiriman pesan template berbayar, atau perubahan infrastruktur) dibatasi oleh mekanisme persetujuan internal sebelum dieksekusi.</li>
+    </ul>
+    <p class="legal-muted">
+      SeinDevStudio tidak mengklaim sertifikasi keamanan eksternal tertentu di luar kontrol teknis yang diterapkan.
+    </p>
+  </section>
+
+  <section>
+    <h2>8. Penggunaan localStorage dan Cookie Teknis</h2>
+    <p>
+      Website <code>https://portfolio.seindevstudio.web.id</code> saat ini <strong>tidak memasang</strong> skrip pelacak iklan,
+      pixel pemasaran, maupun cookie pelacakan pihak ketiga di browser pengunjung.
+    </p>
+    <ul>
+      <li><code>seindev_theme</code> pada <code>localStorage</code>: menyimpan pilihan tema tampilan (balanced, light, atau dark).</li>
+      <li><code>seindev_lang</code> pada <code>localStorage</code>: menyimpan pilihan bahasa antarmuka (EN atau ID).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>9. Hak Pengguna dan Perubahan Kebijakan</h2>
+    <p>
+      Pengguna berhak meminta informasi mengenai data yang tersimpan, meminta koreksi data yang tidak akurat, mencabut izin OAuth kapan saja, serta mengajukan penghapusan data melalui halaman <a href="/data-deletion">Data Deletion Request</a> atau menghubungi <a href="mailto:seindevstudio@gmail.com">seindevstudio@gmail.com</a>. Permintaan ditanggapi maksimal <strong>3 hari kerja</strong> dengan target penyelesaian maksimal <strong>30 hari kalender</strong> setelah identitas dan permintaan diverifikasi.
+    </p>
+    <p>
+      <strong>Riwayat Perubahan:</strong> Versi 1.0 — Berlaku sejak 16 Desember 2026.
+    </p>
+  </section>
+</LegalLayout>
