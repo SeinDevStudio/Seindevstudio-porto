@@ -38,6 +38,8 @@ export const SITE_META = {
     tiktok: 'https://www.tiktok.com/@sein.dev.studio',
     whatsapp: 'https://wa.me/6282371734112',
     lynk: 'https://lynk.id/seindevstudio',
+    linkedin: 'https://www.linkedin.com/in/muhammad-husein-alhafidz',
+    jasa: 'https://jasa.seindevstudio.web.id',
   },
 } as const;
 
