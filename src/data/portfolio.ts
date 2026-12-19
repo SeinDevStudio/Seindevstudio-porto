@@ -272,6 +272,22 @@ export const CERTIFICATES: CertificateItem[] = [
     pdfPath: '/docs/certificate-p497yizg8usq-1796079576.pdf',
     thumbImage: '/media/certificates/cert-anthropic-claude-101.webp',
   },
+  {
+    id: 'cert-redteam-ccep',
+    num: '05 · Red Team Leaders · 2026',
+    issuer: 'Red Team Leaders',
+    title: 'Certified Cybersecurity Educator Professional (CCEP)',
+    pdfPath: '/docs/certificate-ccep-red-team-leaders.pdf',
+    thumbImage: '/media/certificates/cert-redteam-ccep.webp',
+  },
+  {
+    id: 'cert-redteam-bug-bounty',
+    num: '06 · Red Team Leaders · 2026',
+    issuer: 'Red Team Leaders',
+    title: 'Introduction to Bug Bounty',
+    pdfPath: '/docs/certificate-introduction-to-bug-bounty.pdf',
+    thumbImage: '/media/certificates/cert-redteam-bug-bounty.webp',
+  },
 ];
 
 export const EXPERTISE_LIST = [
