@@ -296,6 +296,25 @@ export const PROJECTS: ProjectItem[] = [
     featured: false,
     filterGroup: 'product',
   },
+  {
+    id: 'boredbit',
+    num: '15',
+    tone: 'tone-light',
+    categoryKey: 'Game Portal',
+    statusKey: 'Astro · TypeScript · Web Audio',
+    title: 'BoredBit',
+    descEn:
+      'Bilingual (EN/ID) tactile browser game portal featuring six original quick-play games (Block Drop, Tile Merge, Sky Hop, Daily Word, Tap Rush, and Path Escape) with daily seeded challenges, local streaks, procedural Web Audio BGM & SFX, and AdSense-ready layout.',
+    descId:
+      'Portal game browser bilingual (EN/ID) berisi enam game orisinal ringan (Susun Balok, Gabung Angka, Lompat Ritme, Tebak Kata Harian, Refleks Kilat, dan Jalur Cepat) lengkap dengan tantangan harian, streak lokal, BGM & SFX Web Audio prosedural, serta tata letak siap AdSense.',
+    tags: ['Astro', 'TypeScript', 'Web Audio', 'EN/ID'],
+    image: '/media/projects/boredbit-1.webp',
+    imageAlt: 'BoredBit bilingual tactile browser game portal screenshot',
+    liveUrl: 'https://boredbit.vercel.app',
+    liveLabelKey: 'prj_live_play',
+    featured: true,
+    filterGroup: 'game',
+  },
 ];
 
 export const CERTIFICATES: CertificateItem[] = [
