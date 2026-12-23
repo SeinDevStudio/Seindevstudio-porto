@@ -315,6 +315,25 @@ export const PROJECTS: ProjectItem[] = [
     featured: true,
     filterGroup: 'game',
   },
+  {
+    id: 'kasirku',
+    num: '16',
+    tone: 'tone-ivory',
+    categoryKey: 'Digital Product · POS',
+    statusKey: 'React · TypeScript · Offline PWA',
+    title: 'KasirKu — POS & Pembukuan UMKM',
+    descEn:
+      'Offline-ready point-of-sale and bookkeeping PWA for Indonesian SMEs with switchable analytics charts (Bar, Line, Area, Donut), universal multi-level unit conversions, camera barcode scanner (EAN-13/QR), thermal 58/80mm & A5/A4 PDF invoices with PNG signature, multi-user PIN roles, Excel/PDF exports, and optional Gemini AI helper.',
+    descId:
+      'Aplikasi kasir (POS) dan pembukuan UMKM 100% offline/PWA tanpa biaya langganan, lengkap dengan Dashboard analitik grafik (Batang, Garis, Area, Donut), konversi satuan bertingkat universal, scan barcode kamera (EAN-13/QR), struk thermal 58/80mm & Invoice A4 PDF + TTD PNG, multi-akun PIN, ekspor Excel/PDF, dan asisten AI Gemini opsional.',
+    tags: ['React', 'PWA', 'Offline', 'Lynk.id'],
+    image: '/media/projects/kasirku-1.webp',
+    imageAlt: 'KasirKu POS dan pembukuan UMKM dashboard screenshot',
+    liveUrl: 'https://lynk.id/seindevstudio/gqyjwqwz9qdd',
+    liveLabelKey: 'prj_live_product',
+    featured: true,
+    filterGroup: 'product',
+  },
 ];
 
 export const CERTIFICATES: CertificateItem[] = [
