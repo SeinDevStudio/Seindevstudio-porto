@@ -334,6 +334,25 @@ export const PROJECTS: ProjectItem[] = [
     featured: true,
     filterGroup: 'product',
   },
+  {
+    id: 'kasku',
+    num: '17',
+    tone: 'tone-dark',
+    categoryKey: 'Digital Product · Finance',
+    statusKey: 'HTML · CSS · JS · Offline PWA',
+    title: 'Kasku v2 — Buku Kas Pribadi AI',
+    descEn:
+      'Private-banking styled personal finance PWA with zero subscription: record via text, voice notes (VN), or receipt photos, switchable cashflow & category charts, multi-wallet transfers, monthly budgets, recurring bills, debts/receivables, savings goals, privacy hide-balance toggle, CSV/PDF export, live model loader, and optional read-only desktop MCP server.',
+    descId:
+      'Aplikasi buku kas pribadi bergaya bank privat tanpa biaya langganan (offline PWA): catat pakai teks, rekam suara (VN AI), atau foto struk, grafik multi-jenis, multi-dompet & transfer, budget bulanan, tagihan rutin, hutang-piutang, target tabungan, tombol sembunyikan saldo, ekspor CSV/PDF, tombol Muat Model aktif, plus bonus MCP server desktop read-only.',
+    tags: ['PWA', 'VN AI', 'Offline', 'Lynk.id'],
+    image: '/media/projects/kasku-1.webp',
+    imageAlt: 'Kasku v2 buku kas pribadi gaya bank screenshot',
+    liveUrl: 'https://lynk.id/seindevstudio/zvxgqoj0m164',
+    liveLabelKey: 'prj_live_product',
+    featured: true,
+    filterGroup: 'product',
+  },
 ];
 
 export const CERTIFICATES: CertificateItem[] = [
