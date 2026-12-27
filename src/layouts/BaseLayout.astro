@@ -35,7 +35,9 @@ const canonicalUrl = new URL(Astro.url.pathname, siteOrigin).toString();
   <meta property="og:image" content={resolvedOgImage} />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content={resolvedOgImage} />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
   <link rel="preload" as="image" href="/media/saya/main.webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -62,8 +64,9 @@ const canonicalUrl = new URL(Astro.url.pathname, siteOrigin).toString();
     '@type': 'Person',
     name: SITE_META.owner,
     alternateName: SITE_META.brand,
+    url: 'https://portfolio.seindevstudio.web.id/',
     jobTitle: 'Independent Game & Web Developer',
-    sameAs: [SITE_META.socials.github, SITE_META.socials.instagram, SITE_META.socials.tiktok, SITE_META.socials.lynk],
+    sameAs: [SITE_META.socials.github, SITE_META.socials.instagram, SITE_META.socials.tiktok, SITE_META.socials.lynk, SITE_META.socials.jasa],
   })} />
 </head>
 <body>
