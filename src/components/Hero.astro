@@ -24,6 +24,28 @@ import { SITE_META } from '../data/portfolio';
       <div class="mono" style="color:var(--hero-muted);">{SITE_META.owner}</div>
       <div style="font-weight:600; margin:4px 0;" data-i18n="hero_role">Founder — {SITE_META.brand}</div>
       <div class="mono" style="color:var(--hero-muted);">Game Dev · Web Dev · Bug Hunting</div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:12px;">
+        <a
+          class="btn-surface magnetic"
+          style="min-height:36px; padding:7px 14px; font-size:12px;"
+          href={SITE_META.socials.jasa}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="cta_order_web"
+        >
+          Order Website ↗
+        </a>
+        <a
+          class="btn-surface magnetic"
+          style="min-height:36px; padding:7px 14px; font-size:12px;"
+          href={SITE_META.socials.whatsapp}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="cta_whatsapp"
+        >
+          Chat WhatsApp ↗
+        </a>
+      </div>
     </div>
   </div>
 </section>

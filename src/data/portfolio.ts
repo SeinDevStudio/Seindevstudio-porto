@@ -11,7 +11,7 @@ export interface ProjectItem {
   image: string;
   imageAlt: string;
   liveUrl?: string;
-  liveLabelKey?: 'prj_live_play' | 'prj_live_product';
+  liveLabelKey?: 'prj_live_play' | 'prj_live_product' | 'prj_live_site';
   featured?: boolean;
   filterGroup: 'game' | 'web' | 'sec' | 'product';
 }
@@ -45,127 +45,8 @@ export const SITE_META = {
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: 'cyber-breach-firewall-escape',
-    num: '01',
-    tone: 'tone-dark',
-    categoryKey: 'Game Dev',
-    statusKey: 'Three.js · TypeScript · WebGL',
-    title: 'Cyber Breach: Firewall Escape',
-    descEn:
-      '3D third-person stealth infiltration game built with Three.js and TypeScript featuring 5 fortified server sectors, line-of-sight patrol drones, firewall lasers, phase dash, and procedural Web Audio synth.',
-    descId:
-      'Game stealth infiltrasi 3D third-person berbasis Three.js dan TypeScript dengan 5 sektor server, drone patroli line-of-sight, laser firewall, phase dash, dan audio synth prosedural.',
-    tags: ['Three.js', 'TypeScript', 'WebGL', 'Web Audio'],
-    image: '/media/projects/cyber-breach-1.webp',
-    imageAlt: 'Cyber Breach: Firewall Escape 3D stealth game screenshot',
-    featured: true,
-    filterGroup: 'game',
-  },
-  {
-    id: 'bug-hunter-assistant',
-    num: '02',
-    tone: 'tone-ivory',
-    categoryKey: 'Cyber Security',
-    statusKey: 'Next.js · Supabase · Gemini AI',
-    title: 'Purple Team Security Hub',
-    descEn:
-      'Private Red & Blue Team security operations hub featuring OWASP WSTG target checklists, SSRF-hardened passive header & recon scanner, Blue Team hardening config generator, and Gemini AI bug report & SOC incident triage.',
-    descId:
-      'Workspace keamanan Red Team & Blue Team dengan checklist OWASP WSTG, passive security header scanner anti-SSRF, generator konfigurasi hardening server, serta asisten AI Gemini untuk laporan bug bounty dan SOC triage.',
-    tags: ['Next.js', 'Supabase', 'Gemini AI', 'AppSec'],
-    image: '/media/projects/bug-hunter-1.webp',
-    imageAlt: 'Purple Team Security Hub dashboard screenshot',
-    featured: true,
-    filterGroup: 'sec',
-  },
-  {
-    id: 'pencatat-keuangan-ai',
-    num: '03',
-    tone: 'tone-graphite',
-    categoryKey: 'Web App · PWA',
-    statusKey: 'Next.js · Supabase · Gemini AI',
-    title: 'Catatan Keuangan AI',
-    descEn:
-      'Private single-user personal finance ledger and PWA featuring natural-language transaction parsing, receipt scanning, monthly category budget limits, Gemini Q&A insights, and PDF report export.',
-    descId:
-      'Aplikasi web dan PWA pencatat keuangan pribadi dengan input bahasa alami, scan foto struk, batas anggaran kategori bulanan, tanya jawab Gemini AI, serta ekspor laporan PDF.',
-    tags: ['Next.js', 'Supabase', 'Gemini AI', 'PWA'],
-    image: '/media/projects/pencatat-keuangan-1.webp',
-    imageAlt: 'Catatan Keuangan AI personal finance tracker screenshot',
-    featured: true,
-    filterGroup: 'web',
-  },
-  {
-    id: 'game-edukasi-ips',
-    num: '04',
-    tone: 'tone-light',
-    categoryKey: 'Thesis Project',
-    statusKey: 'Unity · Educational Game',
-    title: 'Game Edukasi IPS',
-    descEn:
-      'Chronicles of Nusantara — 2D history educational adventure and quiz game applying Fisher-Yates Shuffle randomization, four mini-games, boss quiz, and teacher dashboard.',
-    descId:
-      'Chronicles of Nusantara — game petualangan dan kuis sejarah IPS dengan algoritma Fisher-Yates Shuffle, empat mini-game, boss quiz, dan dashboard guru.',
-    tags: ['Unity', 'C#', 'Supabase', 'Fisher-Yates'],
-    image: '/media/projects/game-ips-1.webp',
-    imageAlt: 'Game Edukasi IPS — Chronicles of Nusantara screenshot',
-    featured: true,
-    filterGroup: 'game',
-  },
-  {
-    id: 'jam-terakhir',
-    num: '05',
-    tone: 'tone-dark',
-    categoryKey: 'Personal Project',
-    statusKey: 'Roblox Studio · Co-op Horror',
-    title: 'Jam Terakhir',
-    descEn:
-      'Atmospheric Indonesian co-op horror experience built in Roblox Studio featuring multi-chapter progression, randomized roles, and three-place architecture.',
-    descId:
-      'Pengalaman horor co-op bernuansa Indonesia di Roblox Studio dengan progresi multi-bab, peran acak, dan arsitektur tiga place.',
-    tags: ['Roblox Studio', 'Luau', 'GDD'],
-    image: '/media/projects/jam-terakhir-1.webp',
-    imageAlt: 'Jam Terakhir Roblox co-op horror screenshot',
-    featured: true,
-    filterGroup: 'game',
-  },
-  {
-    id: 'manajemen-jasa',
-    num: '06',
-    tone: 'tone-ivory',
-    categoryKey: 'Studio Platform',
-    statusKey: 'Web Application · Order Tracking',
-    title: 'Manajemen Jasa',
-    descEn:
-      'Web service and order-tracking platform for SeinDevStudio featuring service catalog, transparent pricing, and unique order code lookup.',
-    descId:
-      'Platform layanan pembuatan website dan pelacakan pesanan SeinDevStudio dengan katalog layanan, harga transparan, dan kode pelacakan unik.',
-    tags: ['Web App', 'Order Tracking', 'UI/UX'],
-    image: '/media/projects/manajemen-jasa-1.webp',
-    imageAlt: 'Manajemen Jasa SeinDevStudio web platform screenshot',
-    featured: true,
-    filterGroup: 'web',
-  },
-  {
-    id: 'kursusku',
-    num: '07',
-    tone: 'tone-graphite',
-    categoryKey: 'Client Work',
-    statusKey: 'Laravel · Vite',
-    title: 'KursusKu',
-    descEn:
-      'Custom course platform website developed for a client using Laravel and Vite with structured course catalog and registration flow.',
-    descId:
-      'Website platform kursus kustom yang dikembangkan untuk klien menggunakan Laravel dan Vite dengan katalog kursus dan alur pendaftaran.',
-    tags: ['Laravel', 'Vite', 'PHP'],
-    image: '/media/projects/kursusku-1.webp',
-    imageAlt: 'KursusKu course platform website screenshot',
-    featured: false,
-    filterGroup: 'web',
-  },
-  {
     id: 'kasirku',
-    num: '08',
+    num: '01',
     tone: 'tone-ivory',
     categoryKey: 'Digital Product · POS',
     statusKey: 'React · TypeScript · Offline PWA',
@@ -184,7 +65,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'kasirku-multi-device',
-    num: '09',
+    num: '02',
     tone: 'tone-light',
     categoryKey: 'Digital Product · Multi-Device POS',
     statusKey: 'React · PWA · Cloud Auto-Sync',
@@ -203,7 +84,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'kasku',
-    num: '10',
+    num: '03',
     tone: 'tone-dark',
     categoryKey: 'Digital Product · Finance',
     statusKey: 'PWA · Voice & Receipt AI · Offline',
@@ -219,6 +100,127 @@ export const PROJECTS: ProjectItem[] = [
     liveLabelKey: 'prj_live_product',
     featured: true,
     filterGroup: 'product',
+  },
+  {
+    id: 'manajemen-jasa',
+    num: '04',
+    tone: 'tone-graphite',
+    categoryKey: 'Studio Platform',
+    statusKey: 'Astro · Order Tracking · API Hub',
+    title: 'Manajemen Jasa — SeinDevStudio',
+    descEn:
+      'Bilingual web service and live order-tracking platform for SeinDevStudio featuring transparent pricing, automated unique order codes, WhatsApp & Telegram notifications, and printable PDF order receipts.',
+    descId:
+      'Platform layanan pembuatan website dan pelacakan pesanan SeinDevStudio (ID/EN) dengan paket harga transparan, kode lacak otomatis, notifikasi WhatsApp & Telegram, serta struk pesanan PDF.',
+    tags: ['Astro', 'Order Tracking', 'API', 'UI/UX'],
+    image: '/media/projects/manajemen-jasa-1.webp',
+    imageAlt: 'Manajemen Jasa SeinDevStudio web platform screenshot',
+    liveUrl: 'https://jasa.seindevstudio.web.id',
+    liveLabelKey: 'prj_live_site',
+    featured: true,
+    filterGroup: 'web',
+  },
+  {
+    id: 'game-edukasi-ips',
+    num: '05',
+    tone: 'tone-light',
+    categoryKey: 'Thesis Project',
+    statusKey: 'Unity · Educational Game',
+    title: 'Chronicles of Nusantara (Game Edukasi IPS)',
+    descEn:
+      '2D history educational adventure and quiz game applying Fisher-Yates Shuffle randomization, four mini-games, boss quiz, and teacher dashboard.',
+    descId:
+      'Game petualangan dan kuis sejarah IPS 2D dengan algoritma Fisher-Yates Shuffle, empat mini-game, boss quiz, dan dashboard guru.',
+    tags: ['Unity', 'C#', 'Supabase', 'Fisher-Yates'],
+    image: '/media/projects/game-ips-1.webp',
+    imageAlt: 'Game Edukasi IPS — Chronicles of Nusantara screenshot',
+    featured: true,
+    filterGroup: 'game',
+  },
+  {
+    id: 'cyber-breach-firewall-escape',
+    num: '06',
+    tone: 'tone-dark',
+    categoryKey: 'Game Dev',
+    statusKey: 'Three.js · TypeScript · WebGL',
+    title: 'Cyber Breach: Firewall Escape',
+    descEn:
+      '3D third-person stealth infiltration game built with Three.js and TypeScript featuring 5 fortified server sectors, line-of-sight patrol drones, firewall lasers, phase dash, and procedural Web Audio synth.',
+    descId:
+      'Game stealth infiltrasi 3D third-person berbasis Three.js dan TypeScript dengan 5 sektor server, drone patroli line-of-sight, laser firewall, phase dash, dan audio synth prosedural.',
+    tags: ['Three.js', 'TypeScript', 'WebGL', 'Web Audio'],
+    image: '/media/projects/cyber-breach-1.webp',
+    imageAlt: 'Cyber Breach: Firewall Escape 3D stealth game screenshot',
+    featured: true,
+    filterGroup: 'game',
+  },
+  {
+    id: 'bug-hunter-assistant',
+    num: '07',
+    tone: 'tone-ivory',
+    categoryKey: 'Cyber Security',
+    statusKey: 'Next.js · Supabase · Gemini AI',
+    title: 'Purple Team Security Hub',
+    descEn:
+      'Private Red & Blue Team security operations hub featuring OWASP WSTG target checklists, SSRF-hardened passive header & recon scanner, Blue Team hardening config generator, and Gemini AI bug report & SOC incident triage.',
+    descId:
+      'Workspace keamanan Red Team & Blue Team dengan checklist OWASP WSTG, passive security header scanner anti-SSRF, generator konfigurasi hardening server, serta asisten AI Gemini untuk laporan bug bounty dan SOC triage.',
+    tags: ['Next.js', 'Supabase', 'Gemini AI', 'AppSec'],
+    image: '/media/projects/bug-hunter-1.webp',
+    imageAlt: 'Purple Team Security Hub dashboard screenshot',
+    featured: true,
+    filterGroup: 'sec',
+  },
+  {
+    id: 'pencatat-keuangan-ai',
+    num: '08',
+    tone: 'tone-graphite',
+    categoryKey: 'Web App · PWA',
+    statusKey: 'Next.js · Supabase · Gemini AI',
+    title: 'Catatan Keuangan AI',
+    descEn:
+      'Private single-user personal finance ledger and PWA featuring natural-language transaction parsing, receipt scanning, monthly category budget limits, Gemini Q&A insights, and PDF report export.',
+    descId:
+      'Aplikasi web dan PWA pencatat keuangan pribadi dengan input bahasa alami, scan foto struk, batas anggaran kategori bulanan, tanya jawab Gemini AI, serta ekspor laporan PDF.',
+    tags: ['Next.js', 'Supabase', 'Gemini AI', 'PWA'],
+    image: '/media/projects/pencatat-keuangan-1.webp',
+    imageAlt: 'Catatan Keuangan AI personal finance tracker screenshot',
+    featured: false,
+    filterGroup: 'web',
+  },
+  {
+    id: 'kursusku',
+    num: '09',
+    tone: 'tone-light',
+    categoryKey: 'Client Work',
+    statusKey: 'Laravel · Vite',
+    title: 'KursusKu',
+    descEn:
+      'Custom course platform website developed for a client using Laravel and Vite with structured course catalog and registration flow.',
+    descId:
+      'Website platform kursus kustom yang dikembangkan untuk klien menggunakan Laravel dan Vite dengan katalog kursus dan alur pendaftaran.',
+    tags: ['Laravel', 'Vite', 'PHP'],
+    image: '/media/projects/kursusku-1.webp',
+    imageAlt: 'KursusKu course platform website screenshot',
+    featured: false,
+    filterGroup: 'web',
+  },
+  {
+    id: 'jam-terakhir',
+    num: '10',
+    tone: 'tone-dark',
+    categoryKey: 'Personal Project',
+    statusKey: 'Roblox Studio · Co-op Horror',
+    title: 'Jam Terakhir',
+    descEn:
+      'Atmospheric Indonesian co-op horror experience built in Roblox Studio featuring multi-chapter progression, randomized roles, and three-place architecture.',
+    descId:
+      'Pengalaman horor co-op bernuansa Indonesia di Roblox Studio dengan progresi multi-bab, peran acak, dan arsitektur tiga place.',
+    tags: ['Roblox Studio', 'Luau', 'GDD'],
+    image: '/media/projects/jam-terakhir-1.webp',
+    imageAlt: 'Jam Terakhir Roblox co-op horror screenshot',
+    featured: false,
+    filterGroup: 'game',
   },
 ];
 

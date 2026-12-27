@@ -51,7 +51,7 @@ const totalStr = String(featuredProjects.length).padStart(2, '0');
                     rel="noopener noreferrer"
                     data-i18n={p.liveLabelKey ?? 'prj_live_play'}
                   >
-                    {p.liveLabelKey === 'prj_live_product' ? 'View Product ↗' : 'Play Live ↗'}
+                    {p.liveLabelKey === 'prj_live_product' ? 'View Product ↗' : p.liveLabelKey === 'prj_live_site' ? 'Visit Website ↗' : 'Play Live ↗'}
                   </a>
                 </div>
               )}

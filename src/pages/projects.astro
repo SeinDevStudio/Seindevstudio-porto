@@ -13,7 +13,7 @@ import { PROJECTS, SITE_META } from '../data/portfolio';
       <div class="archive-inner">
         <div class="archive-topbar anim-up d1">
           <a href="/#projects" class="btn-surface magnetic" data-i18n="prj_back_home">← Back to Home</a>
-          <span class="mono" style="color:var(--prj-muted);" data-i18n="prj_page_tag">Complete Archive · 11 Works</span>
+          <span class="mono" style="color:var(--prj-muted);" data-i18n="prj_page_tag">Complete Archive · {PROJECTS.length} Works</span>
         </div>
 
         <h1 class="archive-title">
@@ -73,7 +73,7 @@ import { PROJECTS, SITE_META } from '../data/portfolio';
                         rel="noopener noreferrer"
                         data-i18n={p.liveLabelKey ?? 'prj_live_play'}
                       >
-                        {p.liveLabelKey === 'prj_live_product' ? 'View Product ↗' : 'Play Live ↗'}
+                        {p.liveLabelKey === 'prj_live_product' ? 'View Product ↗' : p.liveLabelKey === 'prj_live_site' ? 'Visit Website ↗' : 'Play Live ↗'}
                       </a>
                     </div>
                   )}
